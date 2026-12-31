@@ -1,0 +1,1094 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#142638"><meta name="apple-mobile-web-app-capable" content="yes"><title>Mein Pokédex · Kartensammlung</title><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'self' https://*.supabase.co blob: data: https://api.tcgdex.net; img-src 'self' blob: data: https://assets.tcgdex.net; worker-src 'self' blob:">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#142638;font:16px/1.4 system-ui,-apple-system,sans-serif;--mint:#9ef5ce;--ink:#142638}main,header>div,nav>div{max-width:780px;margin:auto;padding:16px}main{padding-bottom:125px}header{background:var(--ink);color:white;padding-top:env(safe-area-inset-top)}h1,h2,h3,p{margin:0 0 12px}h1{font-size:23px;margin:0;letter-spacing:-.8px}h2{font-size:22px;letter-spacing:-.6px}small,.sub,label{font-size:13px;color:#526476}strong,b{font-weight:750}button,select,input,textarea{font:inherit;color:inherit;min-width:0;border:1px solid #d5dde3;background:white;border-radius:13px;padding:11px;min-height:45px}button{cursor:pointer;font-size:14px;font-weight:650;touch-action:manipulation}button:active{transform:scale(.97)}input,select,textarea{width:100%}label{display:block;margin-bottom:10px;font-weight:600}label>*{margin-top:4px;color:var(--ink);font-size:16px;font-weight:400}.row{display:flex;align-items:center;gap:9px}.row>*{flex:1;min-width:0}.between{display:flex;align-items:center;justify-content:space-between;gap:8px}.primary,.selected{background:var(--ink);color:white;border-color:transparent}.mint{background:var(--mint);color:var(--ink);border:0}.wide{width:100%;margin-bottom:10px}.hero{position:relative;overflow:hidden;padding:5px 0 3px}.hero:after,.back:before{content:'';position:absolute;border:15px solid #ffffff15;border-radius:50%;width:116px;height:116px;right:-5px;top:-11px;background:radial-gradient(circle,transparent 16%,#ffffff15 17% 26%,transparent 27%),linear-gradient(transparent 44%,#ffffff15 44% 56%,transparent 56%);transform:rotate(-25deg);pointer-events:none}.hero b{font-size:34px;letter-spacing:-1px}.hero span{color:var(--mint)}progress{display:block;width:100%;height:8px;margin:9px 0;appearance:none;border:0;border-radius:10px;overflow:hidden;background:#40505f}progress::-webkit-progress-bar{background:#40505f}progress::-webkit-progress-value{background:var(--mint)}.box,article{background:white;border:1px solid #dfe6ea;border-radius:18px;padding:14px;margin-bottom:11px}nav{background:#fffffff7;position:fixed;bottom:0;left:0;right:0;z-index:3;border-top:1px solid #dfe6ea;padding-bottom:env(safe-area-inset-bottom)}nav>div{display:flex;padding:7px}nav button{flex:1;border:0;background:none;color:#596b7d;font-size:12px;padding:6px 1px}nav button.active{background:#daf9ec;color:#104938}svg{display:block;margin:0 auto 3px;width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,322px),1fr));gap:8px;margin:12px 0}article{display:flex;align-items:center;gap:5px;padding:8px;margin:0}article.have{background:#e5fbef;border-color:#abdfc8}.flat{border:0;background:none;padding:6px}.info{flex:1;text-align:left;overflow-wrap:anywhere;font-size:17px}.info small{display:block;font-weight:500;font-size:12px}.star{color:#946007;font-size:23px;width:40px}.check{width:44px;font-size:19px;padding:0}.thumb img{width:100%;border-radius:5px}.thumb{width:46px;border-radius:5px;display:block}.back{display:grid;place-items:center;position:relative;overflow:hidden;width:46px;height:62px;background:#243d56;border-radius:6px;color:#b1ffda;font-weight:800}.back:before{width:35px;height:35px;border-width:5px;top:8px;right:0}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}.tiles button{word-break:break-word;padding:5px;overflow-wrap:anywhere;font-size:12px}.tiles img,.art{display:block;width:100%;border-radius:8px;margin:auto auto 4px}.art{max-width:175px}.muted{color:#657487}.spot{background:#def7ef;border-radius:13px;padding:12px;margin:10px 0}.matrix{display:grid;grid-template-columns:repeat(3,22px);gap:3px}.matrix i{height:20px;background:#fff;border-radius:4px}.matrix i.on{background:#147755}dialog{border:none;border-radius:20px;color:inherit;width:min(94%,480px);max-height:90dvh;padding:18px}dialog::backdrop{background:#0b1b2abc}.frame{width:min(100%,36dvh);background:#132538;position:relative;aspect-ratio:3/4;max-height:48dvh;margin:0 auto 12px;border-radius:18px;overflow:hidden}.frame video,.frame img{width:100%;height:100%;object-fit:cover}.guide{position:absolute;inset:5% 7%;border:2px solid var(--mint);border-radius:12px;box-shadow:0 0 0 100vw #0004}.guide:after{content:'';position:absolute;top:17%;bottom:16%;width:100%;border-block:1px dashed #ffffff80}#msg{color:#145c4c;font-weight:650;font-size:14px;margin:10px 0}#warn{background:#ffdfaa;color:#422;padding:5px}#warn:empty,[hidden]{display:none!important}.compact{margin:10px 0}#hits{max-height:310px;overflow:auto}#hits button{font-size:11px}.danger{color:#a12727}button:disabled{opacity:.5}
+</style><style>#mode{background:#e2e8ec;border-radius:14px;padding:4px;display:flex;margin-bottom:12px}
+#mode button{flex:1;background:none;border:none;min-height:40px;padding:6px;color:#425362}
+#mode [aria-pressed=true]{background:white;color:#142638;box-shadow:0 2px 6px #1426381c;border-radius:11px}
+#series,#pendingCount{font-variant-numeric:tabular-nums;font-weight:700}
+#pendingCount{color:#106849}
+#start p{font-size:15px}
+#live{padding:10px;background:#142638;border-radius:20px;margin-bottom:10px;color:white}
+#live .frame{width:min(100%,32dvh);margin-bottom:6px;background:#071727;border-radius:12px}
+#live .guide{border:2px solid #fff9}
+#live .steady .guide{border-color:var(--mint)}
+#live .guide:after{border:0}
+#frame.flash:after{position:absolute;content:'';inset:0;background:#ffffffa8}
+#live button{border:0;padding:7px;min-height:40px}
+#auto{background:#314559;color:white}
+#auto[aria-pressed=true]{background:var(--mint);color:var(--ink)}
+#live #meter{height:4px;margin:6px 0 10px}
+#hint{font-size:13px;font-weight:600;min-height:19px;text-align:center}
+#pause{background:transparent;color:#fff}
+#tray{padding:11px 13px;margin:0 0 12px}
+#strip{display:flex;gap:7px;overflow-x:auto;margin:8px 0;scrollbar-width:thin}
+#strip button{padding:0;position:relative;flex:none;width:50px;height:68px;overflow:hidden;border-radius:7px}
+#strip img{width:100%;height:100%;object-fit:cover}
+#strip span{position:absolute;bottom:1px;left:1px;font-size:11px;background:#142638;color:white;min-width:19px;border-radius:5px}
+#tray small{font-size:12px}#tray .row{margin-bottom:4px}
+#reviewAll{flex:2}
+#preview canvas{width:92px;max-height:160px;object-fit:contain;cursor:zoom-in}
+#preview canvas.large{width:100%;max-height:60dvh;cursor:zoom-out}
+#preview .row:has(.large){display:block}
+#preview button{font-size:13px;min-height:40px;padding:7px}
+body.capturing header,body.capturing nav,body.capturing #scanTitle{display:none}
+body.capturing main{padding:calc(8px + env(safe-area-inset-top)) 10px calc(8px + env(safe-area-inset-bottom))}
+body.capturing #mode{margin-bottom:7px}
+body.capturing #camera{display:flex;flex-direction:column}
+body.capturing #live{order:-1}
+body.capturing #tray{margin-bottom:0}
+body.capturing #strip button{width:38px;height:50px}
+body.capturing #tray small{display:none}
+body.capturing #live .frame{width:min(100%,max(165px,calc((100dvh - 365px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .75)),385px)}
+@media(max-height:700px){body.capturing #strip{display:none}body.capturing #tray .between{margin-bottom:6px}}
+
+#status{display:block;color:#9ef5ce;font-size:12px;letter-spacing:.25px;font-weight:600}
+#scanState{display:block;width:100%;margin:0 0 14px;background:#fff2cb}
+#savedAt{font-weight:650;color:#135d4d}
+#online{width:24px;min-height:24px;accent-color:#175c49;margin:0 12px 0 0;flex:none}
+#backupCode{height:130px}summary{cursor:pointer;font-size:14px;font-weight:600}
+details{margin:12px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:210px;overflow:auto;font-size:11px}
+#boot{max-width:680px;margin:auto;padding:20px;background:#fff0d4}
+#form .sub{line-height:1.55}#hero:not([hidden]){padding:5px 16px 16px}
+#scanState.danger{font-weight:750}
+header>div,main,nav>div{max-width:1120px}
+header h1{display:flex;align-items:center;gap:10px;font-size:clamp(18px,4.9vw,25px)}
+header h1 svg{color:var(--mint);margin:0;width:30px;height:30px}
+#syncLink{display:flex;align-items:center;gap:7px;min-height:34px;background:#ffffff13;color:#e3edf6;border:1px solid #ffffff24;font-size:13px;border-radius:20px;padding:5px 12px}
+#syncLink:before{content:'';height:8px;width:8px;border-radius:50%;background:#c8d6e0}
+#syncLink[data-state=good]:before{background:#9ef5ce}
+#syncLink[data-state=wait]:before{background:#ffd07a}
+#syncLink[data-state=bad]:before{background:#ff997f}
+#status{color:#486175;font-size:12px}
+#syncPanel{border-color:#b3d2c7;padding:18px}
+#syncPanel h3{margin:0}
+#syncNote{margin:14px 0 6px;font-size:15px;overflow-wrap:anywhere}
+.tag{color:#145640;background:#d9f6ec;border-radius:25px;padding:6px 12px;font-size:12px;font-weight:700}
+#configBox,#conflicts{background:#f2f6f7;border-radius:12px;padding:12px}
+#configBox summary{color:#16553f}
+#configBox p{margin:10px 0}
+#conflicts{margin-bottom:12px;overflow-wrap:anywhere}
+#conflicts p{font-size:14px;white-space:pre-wrap}
+#conflicts button{margin:0 0 10px;width:100%;text-align:left;white-space:pre-wrap}
+#syncForm label input{display:block}
+#scan{max-width:680px;margin:auto}
+#gallery{grid-template-columns:repeat(auto-fill,minmax(min(100%,145px),1fr))}
+#gallery button{padding:10px;font-size:14px}
+#hero{font-size:14px}
+#hero .between{position:relative;z-index:1}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #218a78;outline-offset:1px}
+@media(min-width:850px){
+#data{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+#data>h2,#data>#stats,#data>details{grid-column:1/-1}
+#data .box{margin:0;padding:20px;min-width:0}
+#syncPanel{grid-row:span 2}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 22px}
+#stats h3{grid-column:1/-1}
+#dex{display:grid;grid-template-columns:1.35fr 1fr;column-gap:12px}
+#dex>*:nth-child(n+3){grid-column:1/-1}
+#dex>.row{margin:0}#q{height:100%}
+main{padding-top:24px}
+#hero:not([hidden]){padding-bottom:22px}
+nav button{font-size:14px;display:flex;align-items:center;justify-content:center;gap:12px}
+nav svg{margin:0}
+}
+@media(max-width:375px){header h1 svg{display:none}header .mint{font-size:13px;padding:8px}}
+@media(hover:hover){article:hover{border-color:#6fb397}button:hover{filter:brightness(.96)}}
+</style>
+<body><header><div class="between"><h1><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12H9M15 12H22"/><circle cx="12" cy="12" r="3"/></svg>Mein Pokédex</h1><button class="mint" onclick="go(1)">＋ Scannen</button></div><div class="hero" id="hero"></div><div style="padding-top:0" class="between"><button id="syncLink" onclick="go(3)" title="Geräte verbinden">Nur lokal</button><small style="color:#d8e6e9" id="status">Katalog aus</small></div></header><div id="warn"></div>
+<div id="boot">App wird geladen. Falls dieser Hinweis bleibt, öffne die GitHub-Pages-Adresse in Safari oder einem aktuellen Browser mit aktiviertem JavaScript.</div><main>
+<button hidden id="scanState" onclick="go(1)"></button>
+<section id="dex">
+<input id="q" type="search" placeholder="Name oder Pokédex-Nr. suchen" aria-label="Pokémon suchen">
+<div class="row compact"><select id="gen" aria-label="Generation"><option value="0">Alle Generationen</option></select><select id="filter" aria-label="Bestand"><option>Alle Pokémon</option><option>Vorhanden</option><option>Fehlend</option><option>Favoriten</option></select></div>
+<div id="loc"></div><div class="between"><small id="total"></small><button class="flat" onclick="random()">Zufällig fehlendes ↗</button></div><div class="list" id="list"></div><button class="wide" id="more" onclick="limit+=60;render()">Mehr anzeigen</button>
+</section>
+<section hidden id="scan">
+<div class="between" id="scanTitle"><h2>Kartenscanner</h2><small id="series"></small></div>
+<div id="camera">
+<div id="mode" role="group" aria-label="Aufnahmemodus"><button id="multiple">Serie · bis 30</button><button id="single">Sofort prüfen</button></div>
+<div id="live" hidden>
+<div class="frame" id="frame"><video id="vid" playsinline muted autoplay></video><div class="guide"></div></div>
+<div id="hint" role="status"></div><progress id="meter" value="0" max="1"></progress>
+<div class="row"><button id="auto" aria-pressed="true">Automatik an</button><button id="snap" class="shutter">Auslösen</button><button id="pause">Kamera aus</button></div></div>
+<div id="tray" class="box" hidden><div class="between"><b id="pendingCount"></b><small>Ein Bild zum Prüfen antippen</small></div><div id="strip"></div><div class="row"><button class="primary" id="reviewAll">Jetzt prüfen</button><button id="undo">Letztes löschen</button></div><small><span id="trayState"></span></small></div>
+<div id="start" class="box"><p id="instructions"></p>
+<button class="primary wide" id="openCam">Kamera starten</button>
+<p class="sub">Lege die Karte hochkant auf einen matten, kontrastreichen Untergrund. Halte die vier Ränder kurz ruhig im Rahmen. Nach dem Auslösen die Karte kurz ganz herausnehmen. Prüfe die Fotos vor dem nächsten Backup.</p>
+<div class="row"><button onclick="$('photo').click()">Einzelfoto</button><button onclick="$('batch').click()">Mehrere Fotos</button></div></div>
+<input hidden id="photo" type="file" accept="image/*" capture="environment"><input hidden id="batch" type="file" accept="image/*" multiple>
+</div>
+<div id="preview" hidden class="box"><div class="row"><canvas title="Foto vergrößern" id="canvas"></canvas><div><b id="queue"></b><div class="row compact"><button id="later">Später prüfen</button><button class="danger" id="discard">Verwerfen</button></div><button class="flat" id="reviewCam" hidden>Kamera ausschalten</button><button id="backToTray" class="flat">Zurück zu den Aufnahmen</button></div></div></div>
+<div id="msg" role="status"></div>
+<div class="box" id="form"><h3>Karte prüfen</h3>
+<label>Sprache <select id="lang"><option value="de">Deutsch</option><option value="en">Englisch</option><option value="fr">Französisch</option><option value="it">Italienisch</option><option value="es">Spanisch</option><option value="pt">Portugiesisch</option><option value="ja">Japanisch</option><option value="ko">Koreanisch</option><option value="zh-tw">Chinesisch</option><option value="other">Andere</option></select></label>
+<label>Pokémon im Nationaldex<input id="species" list="suggest" placeholder="z. B. Pikachu oder 25"><datalist id="suggest"></datalist></label>
+<div class="row"><label>Kartenname<input id="card" placeholder="Pikachu ex"></label><label>Nummer<input id="num" placeholder="025/165"></label></div>
+<button class="wide" id="lookup">Bilder online suchen</button><div id="hits" class="tiles"></div>
+<div id="picked"></div>
+<label>Set<input id="set" placeholder="Set wählen oder eintragen"></label>
+<div class="row"><label>Variante<select id="variant"><option>Unbestimmt</option><option>Normal</option><option>Holo</option><option>Reverse Holo</option><option>Full Art</option><option>Sonstige</option></select></label><label>Anzahl<input type="number" id="amount" min="1" value="1" inputmode="numeric"></label></div>
+<label>Seltenheit<input id="rarity"></label>
+<button class="primary wide" id="add">Speichern & weiter</button>
+<button class="wide" onclick="go(0)">Scan beenden</button>
+<small>Texterkennung für Deutsch und Englisch. Sprache vor dem Speichern prüfen. Für weitere Sprachen den deutschen Pokémon-Namen und die Angaben der Karte eintragen. Die Kameraaufnahme bleibt im Browser. Die Texterkennung läuft offline. Set und Seltenheit kannst du ergänzen oder aus dem optionalen Online-Katalog übernehmen.</small></div>
+</section>
+<section id="album" hidden><h2>Meine Karten</h2><input id="aq" type="search" placeholder="Pokémon, Set, Nummer oder Sprache"><div id="gallery" class="tiles"></div></section>
+<section id="data" hidden><h2>Meine Sammlung</h2><div id="syncPanel" class="box">
+<div class="between"><h3>Geräte verbinden</h3><span class="tag" id="syncLabel">Lokal</span></div>
+<p id="syncNote" role="status">Die Synchronisierung wird geladen …</p>
+<p id="lastSync" class="sub"></p>
+<form id="syncForm" method="dialog" autocomplete="on">
+<details id="configBox">
+<summary>Supabase einrichten</summary>
+<p class="sub">Nur dein eigenes Projekt verwenden. Die beiden öffentlichen Werte findest du im Supabase-Projekt unter „Connect“. Die Anleitung im Download erklärt die Einrichtung.</p>
+<label>Projekt-URL<input id="server" placeholder="https://….supabase.co" required type="url" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+<label>Publishable key<input id="publicKey" placeholder="sb_publishable_…" required autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+<p class="sub">Niemals einen geheimen Schlüssel eintragen.</p>
+</details>
+<label>E-Mail der Sammlung<input type="email" id="account" autocomplete="username" autocapitalize="none" required></label>
+<label>Passwort<input type="password" id="pass" autocomplete="current-password" required></label>
+<button class="primary wide" id="connect" type="submit">Anmelden und abgleichen</button>
+<p class="sub">Auf beiden Geräten dasselbe Konto nutzen. Bestätigte Karten, Bildlinks, Favoriten und Notizen werden mit diesem Konto abgeglichen. Die lokale Kopie bleibt nach dem Abmelden auf dem Gerät.</p>
+</form>
+<div id="connected" hidden>
+<div id="conflicts" hidden></div>
+<div class="row"><button id="pull" class="primary">Jetzt abgleichen</button><button id="logout">Abmelden</button></div>
+<p class="sub" style="margin:10px 0 0">Bei geöffneter App nach dem Speichern und alle 15 Sekunden. Warte vor dem Schließen auf „Aktuell“. Die Anmeldung gilt für diesen Tab bis zum Neuladen.</p>
+</div>
+</div>
+<div class="box"><h3>Lokaler Speicher</h3>
+<p id="savedAt"></p><p class="sub" id="queueState"></p>
+<p class="sub">Speichere nach jeder Scanrunde eine JSON-Datei. Sie enthält bestätigte Karten, Varianten, Notizen und Bildverweise. Offene Fotos sind nur im lokalen Zwischenspeicher, bis du sie bestätigst oder löschst.</p>
+<button id="share" class="primary wide">Backup teilen / in Dateien sichern</button>
+<button class="wide" onclick="backup()">JSON herunterladen</button>
+<div class="row"><button onclick="$('file').click()">Backup laden</button><button onclick="csv()">Excel / CSV</button></div>
+<input hidden type="file" id="file" accept=".json,application/json,text/plain,.txt">
+<details><summary>Backup als Text einfügen</summary><textarea id="pasteCode" placeholder="JSON hier einfügen"></textarea><button class="wide" id="loadCode">Text laden</button></details>
+<p class="sub">Zum Umziehen zuerst in der bisherigen App ein Backup sichern. „Backup laden“ ersetzt die aktuelle Sammlung nach Rückfrage. Verwende immer dasselbe Projekt und sichere deine Daten vor einem Wechsel oder einer Neuinstallation.</p></div>
+<div class="box"><label class="row"><input type="checkbox" id="online">Online-Katalog für diese Sitzung</label>
+<p class="sub">Unabhängig vom Geräteabgleich. Wenn aktiviert, werden Suchbegriffe und Bildanfragen an TCGdex gesendet und verfügbare Kartenbilder angezeigt. Fotos bleiben auf deinem Gerät.</p></div>
+<div class="box" id="stats"></div><details><summary>Quellen & Lizenzen</summary><pre>Pokémon-Namen DE / EN: github.com/sindresorhus/pokemon (angepasst), Kartenkatalog und Bilder optional über TCGdex (tcgdex.dev). Inoffizielles privates Sammelwerkzeug.
+Offline-Texterkennung: Tesseract.js v7 und Tesseract.js-core von Naptha, Tesseract; Apache 2.0. Lokaler Wrapper zur Einbettung des unveränderten WASM-Moduls und der Sprachdaten.
+Sprachdaten: tesseract-ocr/tessdata_fast, Deutsch und Englisch. Copyright 1988-1995 Hewlett Packard Company, 2006-2022 Google Inc., Apache 2.0.
+/*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */
+/*!
+ * The buffer module from node.js, for the browser.
+ *
+ * @author   Feross Aboukhadijeh &lt;https://feross.org&gt;
+ * @license  MIT
+ */
+
+/*! ieee754. BSD-3-Clause License. Feross Aboukhadijeh &lt;https://feross.org/opensource&gt; */
+
+/*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */
+
+/** @license zlib.js 2012 - imaya [ https://github.com/imaya/zlib.js ] The MIT License */
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      &quot;control&quot; means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      &quot;Source&quot; form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      &quot;Object&quot; form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      &quot;Work&quot; shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      &quot;Contribution&quot; shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+      &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets &quot;{}&quot;
+      replaced with your own identifying information. (Don&#x27;t include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same &quot;printed page&quot; as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright {yyyy} {name of copyright owner}
+
+   Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+MIT License
+
+Copyright (c) 2014-present, Facebook, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+The MIT License (MIT)
+
+Copyright (c) Feross Aboukhadijeh, and other contributors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Parts of this software are based on node.js:
+
+Copyright Node.js contributors. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to
+deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+See https://github.com/nodejs/node/blob/main/LICENSE for more information.
+
+
+Copyright 2008 Fair Oaks Labs, Inc.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+/**
+ * @license
+ * zlib.js
+ * JavaScript Zlib Library
+ * https://github.com/imaya/zlib.js
+ *
+ * The MIT License
+ *
+ * Copyright (c) 2012 imaya
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the &quot;Software&quot;), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE.
+ */
+
+
+MIT License
+
+Copyright (c) Sindre Sorhus &lt;sindresorhus@gmail.com&gt; (https://sindresorhus.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+</pre></details></section>
+<dialog id="copyDialog"><h3>Backup kopieren</h3><p>Das Teilen von Dateien ist hier nicht verfügbar. Kopiere den Text in eine eigene Datei oder Notiz. Über „Backup als Text einfügen“ kannst du ihn später laden.</p><textarea id="backupCode" readonly></textarea><button id="copyCode">Text kopieren</button> <button onclick="$('copyDialog').close()">Schließen</button></dialog>
+</main><nav><div id="nav"></div></nav>
+<dialog id="dialog"><div id="details"></div><button class="wide" onclick="$('dialog').close()">Abbrechen</button></dialog>
+<script >
+/*! For license information please see tesseract.min.js.LICENSE.txt */
+!function(t,r){"object"==typeof exports&&"object"==typeof module?module.exports=r():"function"==typeof define&&define.amd?define([],r):"object"==typeof exports?exports.Tesseract=r():t.Tesseract=r()}(self,(()=>(()=>{var t={30:(t,r,e)=>{function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}var o=function(t){"use strict";var r,e=Object.prototype,o=e.hasOwnProperty,i=Object.defineProperty||function(t,r,e){t[r]=e.value},a="function"==typeof Symbol?Symbol:{},c=a.iterator||"@@iterator",u=a.asyncIterator||"@@asyncIterator",f=a.toStringTag||"@@toStringTag";function s(t,r,e){return Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}),t[r]}try{s({},"")}catch(t){s=function(t,r,e){return t[r]=e}}function l(t,r,e,n){var o=r&&r.prototype instanceof m?r:m,a=Object.create(o.prototype),c=new N(n||[]);return i(a,"_invoke",{value:P(t,e,c)}),a}function h(t,r,e){try{return{type:"normal",arg:t.call(r,e)}}catch(t){return{type:"throw",arg:t}}}t.wrap=l;var p="suspendedStart",y="suspendedYield",v="executing",d="completed",g={};function m(){}function b(){}function w(){}var L={};s(L,c,(function(){return this}));var x=Object.getPrototypeOf,E=x&&x(x(A([])));E&&E!==e&&o.call(E,c)&&(L=E);var O=w.prototype=m.prototype=Object.create(L);function S(t){["next","throw","return"].forEach((function(r){s(t,r,(function(t){return this._invoke(r,t)}))}))}function j(t,r){function e(i,a,c,u){var f=h(t[i],t,a);if("throw"!==f.type){var s=f.arg,l=s.value;return l&&"object"===n(l)&&o.call(l,"__await")?r.resolve(l.__await).then((function(t){e("next",t,c,u)}),(function(t){e("throw",t,c,u)})):r.resolve(l).then((function(t){s.value=t,c(s)}),(function(t){return e("throw",t,c,u)}))}u(f.arg)}var a;i(this,"_invoke",{value:function(t,n){function o(){return new r((function(r,o){e(t,n,r,o)}))}return a=a?a.then(o,o):o()}})}function P(t,r,e){var n=p;return function(o,i){if(n===v)throw new Error("Generator is already running");if(n===d){if("throw"===o)throw i;return G()}for(e.method=o,e.arg=i;;){var a=e.delegate;if(a){var c=_(a,e);if(c){if(c===g)continue;return c}}if("next"===e.method)e.sent=e._sent=e.arg;else if("throw"===e.method){if(n===p)throw n=d,e.arg;e.dispatchException(e.arg)}else"return"===e.method&&e.abrupt("return",e.arg);n=v;var u=h(t,r,e);if("normal"===u.type){if(n=e.done?d:y,u.arg===g)continue;return{value:u.arg,done:e.done}}"throw"===u.type&&(n=d,e.method="throw",e.arg=u.arg)}}}function _(t,e){var n=e.method,o=t.iterator[n];if(o===r)return e.delegate=null,"throw"===n&&t.iterator.return&&(e.method="return",e.arg=r,_(t,e),"throw"===e.method)||"return"!==n&&(e.method="throw",e.arg=new TypeError("The iterator does not provide a '"+n+"' method")),g;var i=h(o,t.iterator,e.arg);if("throw"===i.type)return e.method="throw",e.arg=i.arg,e.delegate=null,g;var a=i.arg;return a?a.done?(e[t.resultName]=a.value,e.next=t.nextLoc,"return"!==e.method&&(e.method="next",e.arg=r),e.delegate=null,g):a:(e.method="throw",e.arg=new TypeError("iterator result is not an object"),e.delegate=null,g)}function k(t){var r={tryLoc:t[0]};1 in t&&(r.catchLoc=t[1]),2 in t&&(r.finallyLoc=t[2],r.afterLoc=t[3]),this.tryEntries.push(r)}function T(t){var r=t.completion||{};r.type="normal",delete r.arg,t.completion=r}function N(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(k,this),this.reset(!0)}function A(t){if(t){var e=t[c];if(e)return e.call(t);if("function"==typeof t.next)return t;if(!isNaN(t.length)){var n=-1,i=function e(){for(;++n<t.length;)if(o.call(t,n))return e.value=t[n],e.done=!1,e;return e.value=r,e.done=!0,e};return i.next=i}}return{next:G}}function G(){return{value:r,done:!0}}return b.prototype=w,i(O,"constructor",{value:w,configurable:!0}),i(w,"constructor",{value:b,configurable:!0}),b.displayName=s(w,f,"GeneratorFunction"),t.isGeneratorFunction=function(t){var r="function"==typeof t&&t.constructor;return!!r&&(r===b||"GeneratorFunction"===(r.displayName||r.name))},t.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,w):(t.__proto__=w,s(t,f,"GeneratorFunction")),t.prototype=Object.create(O),t},t.awrap=function(t){return{__await:t}},S(j.prototype),s(j.prototype,u,(function(){return this})),t.AsyncIterator=j,t.async=function(r,e,n,o,i){void 0===i&&(i=Promise);var a=new j(l(r,e,n,o),i);return t.isGeneratorFunction(e)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},S(O),s(O,f,"Generator"),s(O,c,(function(){return this})),s(O,"toString",(function(){return"[object Generator]"})),t.keys=function(t){var r=Object(t),e=[];for(var n in r)e.push(n);return e.reverse(),function t(){for(;e.length;){var n=e.pop();if(n in r)return t.value=n,t.done=!1,t}return t.done=!0,t}},t.values=A,N.prototype={constructor:N,reset:function(t){if(this.prev=0,this.next=0,this.sent=this._sent=r,this.done=!1,this.delegate=null,this.method="next",this.arg=r,this.tryEntries.forEach(T),!t)for(var e in this)"t"===e.charAt(0)&&o.call(this,e)&&!isNaN(+e.slice(1))&&(this[e]=r)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(t){if(this.done)throw t;var e=this;function n(n,o){return c.type="throw",c.arg=t,e.next=n,o&&(e.method="next",e.arg=r),!!o}for(var i=this.tryEntries.length-1;i>=0;--i){var a=this.tryEntries[i],c=a.completion;if("root"===a.tryLoc)return n("end");if(a.tryLoc<=this.prev){var u=o.call(a,"catchLoc"),f=o.call(a,"finallyLoc");if(u&&f){if(this.prev<a.catchLoc)return n(a.catchLoc,!0);if(this.prev<a.finallyLoc)return n(a.finallyLoc)}else if(u){if(this.prev<a.catchLoc)return n(a.catchLoc,!0)}else{if(!f)throw new Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return n(a.finallyLoc)}}}},abrupt:function(t,r){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc<=this.prev&&o.call(n,"finallyLoc")&&this.prev<n.finallyLoc){var i=n;break}}i&&("break"===t||"continue"===t)&&i.tryLoc<=r&&r<=i.finallyLoc&&(i=null);var a=i?i.completion:{};return a.type=t,a.arg=r,i?(this.method="next",this.next=i.finallyLoc,g):this.complete(a)},complete:function(t,r){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&r&&(this.next=r),g},finish:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.finallyLoc===t)return this.complete(e.completion,e.afterLoc),T(e),g}},catch:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.tryLoc===t){var n=e.completion;if("throw"===n.type){var o=n.arg;T(e)}return o}}throw new Error("illegal catch attempt")},delegateYield:function(t,e,n){return this.delegate={iterator:A(t),resultName:e,nextLoc:n},"next"===this.method&&(this.arg=r),g}},t}("object"===n(t=e.nmd(t))?t.exports:{});try{regeneratorRuntime=o}catch(t){"object"===("undefined"==typeof globalThis?"undefined":n(globalThis))?globalThis.regeneratorRuntime=o:Function("r","regeneratorRuntime = r")(o)}},35:(t,r,e)=>{"use strict";function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}function o(t,r){var e=Object.keys(t);if(Object.getOwnPropertySymbols){var n=Object.getOwnPropertySymbols(t);r&&(n=n.filter((function(r){return Object.getOwnPropertyDescriptor(t,r).enumerable}))),e.push.apply(e,n)}return e}function i(t,r,e){return(r=function(t){var r=function(t){if("object"!=n(t)||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var e=r.call(t,"string");if("object"!=n(e))return e;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t);return"symbol"==n(r)?r:r+""}(r))in t?Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}):t[r]=e,t}var a="browser"===e(938)("type")?function(t){return new URL(t,window.location.href).href}:function(t){return t};t.exports=function(t){var r=function(t){for(var r=1;r<arguments.length;r++){var e=null!=arguments[r]?arguments[r]:{};r%2?o(Object(e),!0).forEach((function(r){i(t,r,e[r])})):Object.getOwnPropertyDescriptors?Object.defineProperties(t,Object.getOwnPropertyDescriptors(e)):o(Object(e)).forEach((function(r){Object.defineProperty(t,r,Object.getOwnPropertyDescriptor(e,r))}))}return t}({},t);return["corePath","workerPath","langPath"].forEach((function(e){t[e]&&(r[e]=a(r[e]))})),r}},65:function(t,r){"use strict";var e=this,n=!1;r.logging=n,r.setLogging=function(t){n=t},r.log=function(){for(var t=arguments.length,r=new Array(t),o=0;o<t;o++)r[o]=arguments[o];return n?console.log.apply(e,r):null}},70:t=>{"use strict";t.exports=function(t,r){return"".concat(t,"-").concat(r,"-").concat(Math.random().toString(16).slice(3,8))}},130:t=>{"use strict";function r(t){return r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},r(t)}function e(){e=function(){return n};var t,n={},o=Object.prototype,i=o.hasOwnProperty,a=Object.defineProperty||function(t,r,e){t[r]=e.value},c="function"==typeof Symbol?Symbol:{},u=c.iterator||"@@iterator",f=c.asyncIterator||"@@asyncIterator",s=c.toStringTag||"@@toStringTag";function l(t,r,e){return Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}),t[r]}try{l({},"")}catch(t){l=function(t,r,e){return t[r]=e}}function h(t,r,e,n){var o=r&&r.prototype instanceof b?r:b,i=Object.create(o.prototype),c=new A(n||[]);return a(i,"_invoke",{value:_(t,e,c)}),i}function p(t,r,e){try{return{type:"normal",arg:t.call(r,e)}}catch(t){return{type:"throw",arg:t}}}n.wrap=h;var y="suspendedStart",v="suspendedYield",d="executing",g="completed",m={};function b(){}function w(){}function L(){}var x={};l(x,u,(function(){return this}));var E=Object.getPrototypeOf,O=E&&E(E(G([])));O&&O!==o&&i.call(O,u)&&(x=O);var S=L.prototype=b.prototype=Object.create(x);function j(t){["next","throw","return"].forEach((function(r){l(t,r,(function(t){return this._invoke(r,t)}))}))}function P(t,e){function n(o,a,c,u){var f=p(t[o],t,a);if("throw"!==f.type){var s=f.arg,l=s.value;return l&&"object"==r(l)&&i.call(l,"__await")?e.resolve(l.__await).then((function(t){n("next",t,c,u)}),(function(t){n("throw",t,c,u)})):e.resolve(l).then((function(t){s.value=t,c(s)}),(function(t){return n("throw",t,c,u)}))}u(f.arg)}var o;a(this,"_invoke",{value:function(t,r){function i(){return new e((function(e,o){n(t,r,e,o)}))}return o=o?o.then(i,i):i()}})}function _(r,e,n){var o=y;return function(i,a){if(o===d)throw Error("Generator is already running");if(o===g){if("throw"===i)throw a;return{value:t,done:!0}}for(n.method=i,n.arg=a;;){var c=n.delegate;if(c){var u=k(c,n);if(u){if(u===m)continue;return u}}if("next"===n.method)n.sent=n._sent=n.arg;else if("throw"===n.method){if(o===y)throw o=g,n.arg;n.dispatchException(n.arg)}else"return"===n.method&&n.abrupt("return",n.arg);o=d;var f=p(r,e,n);if("normal"===f.type){if(o=n.done?g:v,f.arg===m)continue;return{value:f.arg,done:n.done}}"throw"===f.type&&(o=g,n.method="throw",n.arg=f.arg)}}}function k(r,e){var n=e.method,o=r.iterator[n];if(o===t)return e.delegate=null,"throw"===n&&r.iterator.return&&(e.method="return",e.arg=t,k(r,e),"throw"===e.method)||"return"!==n&&(e.method="throw",e.arg=new TypeError("The iterator does not provide a '"+n+"' method")),m;var i=p(o,r.iterator,e.arg);if("throw"===i.type)return e.method="throw",e.arg=i.arg,e.delegate=null,m;var a=i.arg;return a?a.done?(e[r.resultName]=a.value,e.next=r.nextLoc,"return"!==e.method&&(e.method="next",e.arg=t),e.delegate=null,m):a:(e.method="throw",e.arg=new TypeError("iterator result is not an object"),e.delegate=null,m)}function T(t){var r={tryLoc:t[0]};1 in t&&(r.catchLoc=t[1]),2 in t&&(r.finallyLoc=t[2],r.afterLoc=t[3]),this.tryEntries.push(r)}function N(t){var r=t.completion||{};r.type="normal",delete r.arg,t.completion=r}function A(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(T,this),this.reset(!0)}function G(e){if(e||""===e){var n=e[u];if(n)return n.call(e);if("function"==typeof e.next)return e;if(!isNaN(e.length)){var o=-1,a=function r(){for(;++o<e.length;)if(i.call(e,o))return r.value=e[o],r.done=!1,r;return r.value=t,r.done=!0,r};return a.next=a}}throw new TypeError(r(e)+" is not iterable")}return w.prototype=L,a(S,"constructor",{value:L,configurable:!0}),a(L,"constructor",{value:w,configurable:!0}),w.displayName=l(L,s,"GeneratorFunction"),n.isGeneratorFunction=function(t){var r="function"==typeof t&&t.constructor;return!!r&&(r===w||"GeneratorFunction"===(r.displayName||r.name))},n.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,L):(t.__proto__=L,l(t,s,"GeneratorFunction")),t.prototype=Object.create(S),t},n.awrap=function(t){return{__await:t}},j(P.prototype),l(P.prototype,f,(function(){return this})),n.AsyncIterator=P,n.async=function(t,r,e,o,i){void 0===i&&(i=Promise);var a=new P(h(t,r,e,o),i);return n.isGeneratorFunction(r)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},j(S),l(S,s,"Generator"),l(S,u,(function(){return this})),l(S,"toString",(function(){return"[object Generator]"})),n.keys=function(t){var r=Object(t),e=[];for(var n in r)e.push(n);return e.reverse(),function t(){for(;e.length;){var n=e.pop();if(n in r)return t.value=n,t.done=!1,t}return t.done=!0,t}},n.values=G,A.prototype={constructor:A,reset:function(r){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(N),!r)for(var e in this)"t"===e.charAt(0)&&i.call(this,e)&&!isNaN(+e.slice(1))&&(this[e]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(r){if(this.done)throw r;var e=this;function n(n,o){return c.type="throw",c.arg=r,e.next=n,o&&(e.method="next",e.arg=t),!!o}for(var o=this.tryEntries.length-1;o>=0;--o){var a=this.tryEntries[o],c=a.completion;if("root"===a.tryLoc)return n("end");if(a.tryLoc<=this.prev){var u=i.call(a,"catchLoc"),f=i.call(a,"finallyLoc");if(u&&f){if(this.prev<a.catchLoc)return n(a.catchLoc,!0);if(this.prev<a.finallyLoc)return n(a.finallyLoc)}else if(u){if(this.prev<a.catchLoc)return n(a.catchLoc,!0)}else{if(!f)throw Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return n(a.finallyLoc)}}}},abrupt:function(t,r){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc<=this.prev&&i.call(n,"finallyLoc")&&this.prev<n.finallyLoc){var o=n;break}}o&&("break"===t||"continue"===t)&&o.tryLoc<=r&&r<=o.finallyLoc&&(o=null);var a=o?o.completion:{};return a.type=t,a.arg=r,o?(this.method="next",this.next=o.finallyLoc,m):this.complete(a)},complete:function(t,r){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&r&&(this.next=r),m},finish:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.finallyLoc===t)return this.complete(e.completion,e.afterLoc),N(e),m}},catch:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.tryLoc===t){var n=e.completion;if("throw"===n.type){var o=n.arg;N(e)}return o}}throw Error("illegal catch attempt")},delegateYield:function(r,e,n){return this.delegate={iterator:G(r),resultName:e,nextLoc:n},"next"===this.method&&(this.arg=t),m}},n}function n(t,r,e,n,o,i,a){try{var c=t[i](a),u=c.value}catch(t){return void e(t)}c.done?r(u):Promise.resolve(u).then(n,o)}function o(t){return function(){var r=this,e=arguments;return new Promise((function(o,i){var a=t.apply(r,e);function c(t){n(a,o,i,c,u,"next",t)}function u(t){n(a,o,i,c,u,"throw",t)}c(void 0)}))}}var i=function(t){return new Promise((function(r,e){var n=new FileReader;n.onload=function(){r(n.result)},n.onerror=function(t){var r=t.target.error.code;e(Error("File could not be read! Code=".concat(r)))},n.readAsArrayBuffer(t)}))},a=function(){var t=o(e().mark((function t(r){var n,c,u;return e().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:if(n=r,void 0!==r){t.next=3;break}return t.abrupt("return","undefined");case 3:if("string"!=typeof r){t.next=16;break}if(!/data:image\/([a-zA-Z]*);base64,([^"]*)/.test(r)){t.next=8;break}n=atob(r.split(",")[1]).split("").map((function(t){return t.charCodeAt(0)})),t.next=14;break;case 8:return t.next=10,fetch(r);case 10:return c=t.sent,t.next=13,c.arrayBuffer();case 13:n=t.sent;case 14:t.next=43;break;case 16:if(!("undefined"!=typeof HTMLElement&&r instanceof HTMLElement)){t.next=30;break}if("IMG"!==r.tagName){t.next=21;break}return t.next=20,a(r.src);case 20:n=t.sent;case 21:if("VIDEO"!==r.tagName){t.next=25;break}return t.next=24,a(r.poster);case 24:n=t.sent;case 25:if("CANVAS"!==r.tagName){t.next=28;break}return t.next=28,new Promise((function(t){r.toBlob(function(){var r=o(e().mark((function r(o){return e().wrap((function(r){for(;;)switch(r.prev=r.next){case 0:return r.next=2,i(o);case 2:n=r.sent,t();case 4:case"end":return r.stop()}}),r)})));return function(t){return r.apply(this,arguments)}}())}));case 28:t.next=43;break;case 30:if(!("undefined"!=typeof OffscreenCanvas&&r instanceof OffscreenCanvas)){t.next=39;break}return t.next=33,r.convertToBlob();case 33:return u=t.sent,t.next=36,i(u);case 36:n=t.sent,t.next=43;break;case 39:if(!(r instanceof File||r instanceof Blob)){t.next=43;break}return t.next=42,i(r);case 42:n=t.sent;case 43:return t.abrupt("return",new Uint8Array(n));case 44:case"end":return t.stop()}}),t)})));return function(r){return t.apply(this,arguments)}}();t.exports=a},192:t=>{"use strict";t.exports={AFR:"afr",AMH:"amh",ARA:"ara",ASM:"asm",AZE:"aze",AZE_CYRL:"aze_cyrl",BEL:"bel",BEN:"ben",BOD:"bod",BOS:"bos",BUL:"bul",CAT:"cat",CEB:"ceb",CES:"ces",CHI_SIM:"chi_sim",CHI_TRA:"chi_tra",CHR:"chr",CYM:"cym",DAN:"dan",DEU:"deu",DZO:"dzo",ELL:"ell",ENG:"eng",ENM:"enm",EPO:"epo",EST:"est",EUS:"eus",FAS:"fas",FIN:"fin",FRA:"fra",FRK:"frk",FRM:"frm",GLE:"gle",GLG:"glg",GRC:"grc",GUJ:"guj",HAT:"hat",HEB:"heb",HIN:"hin",HRV:"hrv",HUN:"hun",IKU:"iku",IND:"ind",ISL:"isl",ITA:"ita",ITA_OLD:"ita_old",JAV:"jav",JPN:"jpn",KAN:"kan",KAT:"kat",KAT_OLD:"kat_old",KAZ:"kaz",KHM:"khm",KIR:"kir",KOR:"kor",KUR:"kur",LAO:"lao",LAT:"lat",LAV:"lav",LIT:"lit",MAL:"mal",MAR:"mar",MKD:"mkd",MLT:"mlt",MSA:"msa",MYA:"mya",NEP:"nep",NLD:"nld",NOR:"nor",ORI:"ori",PAN:"pan",POL:"pol",POR:"por",PUS:"pus",RON:"ron",RUS:"rus",SAN:"san",SIN:"sin",SLK:"slk",SLV:"slv",SPA:"spa",SPA_OLD:"spa_old",SQI:"sqi",SRP:"srp",SRP_LATN:"srp_latn",SWA:"swa",SWE:"swe",SYR:"syr",TAM:"tam",TEL:"tel",TGK:"tgk",TGL:"tgl",THA:"tha",TIR:"tir",TUR:"tur",UIG:"uig",UKR:"ukr",URD:"urd",UZB:"uzb",UZB_CYRL:"uzb_cyrl",VIE:"vie",YID:"yid"}},286:t=>{"use strict";t.exports={workerBlobURL:!0,logger:function(){}}},318:t=>{"use strict";t.exports=function(t){var r,e=t.workerPath,n=t.workerBlobURL;if(Blob&&URL&&n){var o=new Blob(['importScripts("'.concat(e,'");')],{type:"application/javascript"});r=new Worker(URL.createObjectURL(o))}else r=new Worker(e);return r}},330:t=>{"use strict";t.exports={rE:"7.0.0"}},364:function(t,r,e){"use strict";function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}var o=this;function i(){i=function(){return r};var t,r={},e=Object.prototype,o=e.hasOwnProperty,a=Object.defineProperty||function(t,r,e){t[r]=e.value},c="function"==typeof Symbol?Symbol:{},u=c.iterator||"@@iterator",f=c.asyncIterator||"@@asyncIterator",s=c.toStringTag||"@@toStringTag";function l(t,r,e){return Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}),t[r]}try{l({},"")}catch(t){l=function(t,r,e){return t[r]=e}}function h(t,r,e,n){var o=r&&r.prototype instanceof b?r:b,i=Object.create(o.prototype),c=new A(n||[]);return a(i,"_invoke",{value:_(t,e,c)}),i}function p(t,r,e){try{return{type:"normal",arg:t.call(r,e)}}catch(t){return{type:"throw",arg:t}}}r.wrap=h;var y="suspendedStart",v="suspendedYield",d="executing",g="completed",m={};function b(){}function w(){}function L(){}var x={};l(x,u,(function(){return this}));var E=Object.getPrototypeOf,O=E&&E(E(G([])));O&&O!==e&&o.call(O,u)&&(x=O);var S=L.prototype=b.prototype=Object.create(x);function j(t){["next","throw","return"].forEach((function(r){l(t,r,(function(t){return this._invoke(r,t)}))}))}function P(t,r){function e(i,a,c,u){var f=p(t[i],t,a);if("throw"!==f.type){var s=f.arg,l=s.value;return l&&"object"==n(l)&&o.call(l,"__await")?r.resolve(l.__await).then((function(t){e("next",t,c,u)}),(function(t){e("throw",t,c,u)})):r.resolve(l).then((function(t){s.value=t,c(s)}),(function(t){return e("throw",t,c,u)}))}u(f.arg)}var i;a(this,"_invoke",{value:function(t,n){function o(){return new r((function(r,o){e(t,n,r,o)}))}return i=i?i.then(o,o):o()}})}function _(r,e,n){var o=y;return function(i,a){if(o===d)throw Error("Generator is already running");if(o===g){if("throw"===i)throw a;return{value:t,done:!0}}for(n.method=i,n.arg=a;;){var c=n.delegate;if(c){var u=k(c,n);if(u){if(u===m)continue;return u}}if("next"===n.method)n.sent=n._sent=n.arg;else if("throw"===n.method){if(o===y)throw o=g,n.arg;n.dispatchException(n.arg)}else"return"===n.method&&n.abrupt("return",n.arg);o=d;var f=p(r,e,n);if("normal"===f.type){if(o=n.done?g:v,f.arg===m)continue;return{value:f.arg,done:n.done}}"throw"===f.type&&(o=g,n.method="throw",n.arg=f.arg)}}}function k(r,e){var n=e.method,o=r.iterator[n];if(o===t)return e.delegate=null,"throw"===n&&r.iterator.return&&(e.method="return",e.arg=t,k(r,e),"throw"===e.method)||"return"!==n&&(e.method="throw",e.arg=new TypeError("The iterator does not provide a '"+n+"' method")),m;var i=p(o,r.iterator,e.arg);if("throw"===i.type)return e.method="throw",e.arg=i.arg,e.delegate=null,m;var a=i.arg;return a?a.done?(e[r.resultName]=a.value,e.next=r.nextLoc,"return"!==e.method&&(e.method="next",e.arg=t),e.delegate=null,m):a:(e.method="throw",e.arg=new TypeError("iterator result is not an object"),e.delegate=null,m)}function T(t){var r={tryLoc:t[0]};1 in t&&(r.catchLoc=t[1]),2 in t&&(r.finallyLoc=t[2],r.afterLoc=t[3]),this.tryEntries.push(r)}function N(t){var r=t.completion||{};r.type="normal",delete r.arg,t.completion=r}function A(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(T,this),this.reset(!0)}function G(r){if(r||""===r){var e=r[u];if(e)return e.call(r);if("function"==typeof r.next)return r;if(!isNaN(r.length)){var i=-1,a=function e(){for(;++i<r.length;)if(o.call(r,i))return e.value=r[i],e.done=!1,e;return e.value=t,e.done=!0,e};return a.next=a}}throw new TypeError(n(r)+" is not iterable")}return w.prototype=L,a(S,"constructor",{value:L,configurable:!0}),a(L,"constructor",{value:w,configurable:!0}),w.displayName=l(L,s,"GeneratorFunction"),r.isGeneratorFunction=function(t){var r="function"==typeof t&&t.constructor;return!!r&&(r===w||"GeneratorFunction"===(r.displayName||r.name))},r.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,L):(t.__proto__=L,l(t,s,"GeneratorFunction")),t.prototype=Object.create(S),t},r.awrap=function(t){return{__await:t}},j(P.prototype),l(P.prototype,f,(function(){return this})),r.AsyncIterator=P,r.async=function(t,e,n,o,i){void 0===i&&(i=Promise);var a=new P(h(t,e,n,o),i);return r.isGeneratorFunction(e)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},j(S),l(S,s,"Generator"),l(S,u,(function(){return this})),l(S,"toString",(function(){return"[object Generator]"})),r.keys=function(t){var r=Object(t),e=[];for(var n in r)e.push(n);return e.reverse(),function t(){for(;e.length;){var n=e.pop();if(n in r)return t.value=n,t.done=!1,t}return t.done=!0,t}},r.values=G,A.prototype={constructor:A,reset:function(r){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(N),!r)for(var e in this)"t"===e.charAt(0)&&o.call(this,e)&&!isNaN(+e.slice(1))&&(this[e]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(r){if(this.done)throw r;var e=this;function n(n,o){return c.type="throw",c.arg=r,e.next=n,o&&(e.method="next",e.arg=t),!!o}for(var i=this.tryEntries.length-1;i>=0;--i){var a=this.tryEntries[i],c=a.completion;if("root"===a.tryLoc)return n("end");if(a.tryLoc<=this.prev){var u=o.call(a,"catchLoc"),f=o.call(a,"finallyLoc");if(u&&f){if(this.prev<a.catchLoc)return n(a.catchLoc,!0);if(this.prev<a.finallyLoc)return n(a.finallyLoc)}else if(u){if(this.prev<a.catchLoc)return n(a.catchLoc,!0)}else{if(!f)throw Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return n(a.finallyLoc)}}}},abrupt:function(t,r){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc<=this.prev&&o.call(n,"finallyLoc")&&this.prev<n.finallyLoc){var i=n;break}}i&&("break"===t||"continue"===t)&&i.tryLoc<=r&&r<=i.finallyLoc&&(i=null);var a=i?i.completion:{};return a.type=t,a.arg=r,i?(this.method="next",this.next=i.finallyLoc,m):this.complete(a)},complete:function(t,r){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&r&&(this.next=r),m},finish:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.finallyLoc===t)return this.complete(e.completion,e.afterLoc),N(e),m}},catch:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.tryLoc===t){var n=e.completion;if("throw"===n.type){var o=n.arg;N(e)}return o}}throw Error("illegal catch attempt")},delegateYield:function(r,e,n){return this.delegate={iterator:G(r),resultName:e,nextLoc:n},"next"===this.method&&(this.arg=t),m}},r}function a(t,r){(null==r||r>t.length)&&(r=t.length);for(var e=0,n=Array(r);e<r;e++)n[e]=t[e];return n}function c(t,r,e,n,o,i,a){try{var c=t[i](a),u=c.value}catch(t){return void e(t)}c.done?r(u):Promise.resolve(u).then(n,o)}function u(t){return function(){var r=this,e=arguments;return new Promise((function(n,o){var i=t.apply(r,e);function a(t){c(i,n,o,a,u,"next",t)}function u(t){c(i,n,o,a,u,"throw",t)}a(void 0)}))}}var f=e(910),s=e(65).log,l=e(70),h=0;t.exports=function(){var t=l("Scheduler",h),r={},e={},n=[];h+=1;var c=function(){return Object.keys(r).length},p=function(){if(0!==n.length)for(var t=Object.keys(r),o=0;o<t.length;o+=1)if(void 0===e[t[o]]){n[0](r[t[o]]);break}},y=function(r,c){return new Promise((function(l,h){var y=f({action:r,payload:c});n.push(function(){var t=u(i().mark((function t(u){return i().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return n.shift(),e[u.id]=y,t.prev=2,t.t0=l,t.next=6,u[r].apply(o,[].concat(function(t){if(Array.isArray(t))return a(t)}(i=c)||function(t){if("undefined"!=typeof Symbol&&null!=t[Symbol.iterator]||null!=t["@@iterator"])return Array.from(t)}(i)||function(t,r){if(t){if("string"==typeof t)return a(t,r);var e={}.toString.call(t).slice(8,-1);return"Object"===e&&t.constructor&&(e=t.constructor.name),"Map"===e||"Set"===e?Array.from(t):"Arguments"===e||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(e)?a(t,r):void 0}}(i)||function(){throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")}(),[y.id]));case 6:t.t1=t.sent,(0,t.t0)(t.t1),t.next=13;break;case 10:t.prev=10,t.t2=t.catch(2),h(t.t2);case 13:return t.prev=13,delete e[u.id],p(),t.finish(13);case 17:case"end":return t.stop()}var i}),t,null,[[2,10,13,17]])})));return function(r){return t.apply(this,arguments)}}()),s("[".concat(t,"]: Add ").concat(y.id," to JobQueue")),s("[".concat(t,"]: JobQueue length=").concat(n.length)),p()}))},v=function(){var r=u(i().mark((function r(e){var n,o,a,u=arguments;return i().wrap((function(r){for(;;)switch(r.prev=r.next){case 0:if(0!==c()){r.next=2;break}throw Error("[".concat(t,"]: You need to have at least one worker before adding jobs"));case 2:for(n=u.length,o=new Array(n>1?n-1:0),a=1;a<n;a++)o[a-1]=u[a];return r.abrupt("return",y(e,o));case 4:case"end":return r.stop()}}),r)})));return function(t){return r.apply(this,arguments)}}(),d=function(){var t=u(i().mark((function t(){return i().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:Object.keys(r).forEach(function(){var t=u(i().mark((function t(e){return i().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,r[e].terminate();case 2:case"end":return t.stop()}}),t)})));return function(r){return t.apply(this,arguments)}}()),n=[];case 2:case"end":return t.stop()}}),t)})));return function(){return t.apply(this,arguments)}}();return{addWorker:function(e){return r[e.id]=e,s("[".concat(t,"]: Add ").concat(e.id)),s("[".concat(t,"]: Number of workers=").concat(c())),p(),e.id},addJob:v,terminate:d,getQueueLen:function(){return n.length},getNumWorkers:c}}},523:(t,r,e)=>{"use strict";var n=e(830),o=e(318),i=e(862),a=e(727),c=e(753),u=e(130);t.exports={defaultOptions:n,spawnWorker:o,terminateWorker:i,onMessage:a,send:c,loadImage:u}},535:(t,r,e)=>{"use strict";function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}function o(){o=function(){return r};var t,r={},e=Object.prototype,i=e.hasOwnProperty,a=Object.defineProperty||function(t,r,e){t[r]=e.value},c="function"==typeof Symbol?Symbol:{},u=c.iterator||"@@iterator",f=c.asyncIterator||"@@asyncIterator",s=c.toStringTag||"@@toStringTag";function l(t,r,e){return Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}),t[r]}try{l({},"")}catch(t){l=function(t,r,e){return t[r]=e}}function h(t,r,e,n){var o=r&&r.prototype instanceof b?r:b,i=Object.create(o.prototype),c=new A(n||[]);return a(i,"_invoke",{value:_(t,e,c)}),i}function p(t,r,e){try{return{type:"normal",arg:t.call(r,e)}}catch(t){return{type:"throw",arg:t}}}r.wrap=h;var y="suspendedStart",v="suspendedYield",d="executing",g="completed",m={};function b(){}function w(){}function L(){}var x={};l(x,u,(function(){return this}));var E=Object.getPrototypeOf,O=E&&E(E(G([])));O&&O!==e&&i.call(O,u)&&(x=O);var S=L.prototype=b.prototype=Object.create(x);function j(t){["next","throw","return"].forEach((function(r){l(t,r,(function(t){return this._invoke(r,t)}))}))}function P(t,r){function e(o,a,c,u){var f=p(t[o],t,a);if("throw"!==f.type){var s=f.arg,l=s.value;return l&&"object"==n(l)&&i.call(l,"__await")?r.resolve(l.__await).then((function(t){e("next",t,c,u)}),(function(t){e("throw",t,c,u)})):r.resolve(l).then((function(t){s.value=t,c(s)}),(function(t){return e("throw",t,c,u)}))}u(f.arg)}var o;a(this,"_invoke",{value:function(t,n){function i(){return new r((function(r,o){e(t,n,r,o)}))}return o=o?o.then(i,i):i()}})}function _(r,e,n){var o=y;return function(i,a){if(o===d)throw Error("Generator is already running");if(o===g){if("throw"===i)throw a;return{value:t,done:!0}}for(n.method=i,n.arg=a;;){var c=n.delegate;if(c){var u=k(c,n);if(u){if(u===m)continue;return u}}if("next"===n.method)n.sent=n._sent=n.arg;else if("throw"===n.method){if(o===y)throw o=g,n.arg;n.dispatchException(n.arg)}else"return"===n.method&&n.abrupt("return",n.arg);o=d;var f=p(r,e,n);if("normal"===f.type){if(o=n.done?g:v,f.arg===m)continue;return{value:f.arg,done:n.done}}"throw"===f.type&&(o=g,n.method="throw",n.arg=f.arg)}}}function k(r,e){var n=e.method,o=r.iterator[n];if(o===t)return e.delegate=null,"throw"===n&&r.iterator.return&&(e.method="return",e.arg=t,k(r,e),"throw"===e.method)||"return"!==n&&(e.method="throw",e.arg=new TypeError("The iterator does not provide a '"+n+"' method")),m;var i=p(o,r.iterator,e.arg);if("throw"===i.type)return e.method="throw",e.arg=i.arg,e.delegate=null,m;var a=i.arg;return a?a.done?(e[r.resultName]=a.value,e.next=r.nextLoc,"return"!==e.method&&(e.method="next",e.arg=t),e.delegate=null,m):a:(e.method="throw",e.arg=new TypeError("iterator result is not an object"),e.delegate=null,m)}function T(t){var r={tryLoc:t[0]};1 in t&&(r.catchLoc=t[1]),2 in t&&(r.finallyLoc=t[2],r.afterLoc=t[3]),this.tryEntries.push(r)}function N(t){var r=t.completion||{};r.type="normal",delete r.arg,t.completion=r}function A(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(T,this),this.reset(!0)}function G(r){if(r||""===r){var e=r[u];if(e)return e.call(r);if("function"==typeof r.next)return r;if(!isNaN(r.length)){var o=-1,a=function e(){for(;++o<r.length;)if(i.call(r,o))return e.value=r[o],e.done=!1,e;return e.value=t,e.done=!0,e};return a.next=a}}throw new TypeError(n(r)+" is not iterable")}return w.prototype=L,a(S,"constructor",{value:L,configurable:!0}),a(L,"constructor",{value:w,configurable:!0}),w.displayName=l(L,s,"GeneratorFunction"),r.isGeneratorFunction=function(t){var r="function"==typeof t&&t.constructor;return!!r&&(r===w||"GeneratorFunction"===(r.displayName||r.name))},r.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,L):(t.__proto__=L,l(t,s,"GeneratorFunction")),t.prototype=Object.create(S),t},r.awrap=function(t){return{__await:t}},j(P.prototype),l(P.prototype,f,(function(){return this})),r.AsyncIterator=P,r.async=function(t,e,n,o,i){void 0===i&&(i=Promise);var a=new P(h(t,e,n,o),i);return r.isGeneratorFunction(e)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},j(S),l(S,s,"Generator"),l(S,u,(function(){return this})),l(S,"toString",(function(){return"[object Generator]"})),r.keys=function(t){var r=Object(t),e=[];for(var n in r)e.push(n);return e.reverse(),function t(){for(;e.length;){var n=e.pop();if(n in r)return t.value=n,t.done=!1,t}return t.done=!0,t}},r.values=G,A.prototype={constructor:A,reset:function(r){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(N),!r)for(var e in this)"t"===e.charAt(0)&&i.call(this,e)&&!isNaN(+e.slice(1))&&(this[e]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(r){if(this.done)throw r;var e=this;function n(n,o){return c.type="throw",c.arg=r,e.next=n,o&&(e.method="next",e.arg=t),!!o}for(var o=this.tryEntries.length-1;o>=0;--o){var a=this.tryEntries[o],c=a.completion;if("root"===a.tryLoc)return n("end");if(a.tryLoc<=this.prev){var u=i.call(a,"catchLoc"),f=i.call(a,"finallyLoc");if(u&&f){if(this.prev<a.catchLoc)return n(a.catchLoc,!0);if(this.prev<a.finallyLoc)return n(a.finallyLoc)}else if(u){if(this.prev<a.catchLoc)return n(a.catchLoc,!0)}else{if(!f)throw Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return n(a.finallyLoc)}}}},abrupt:function(t,r){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc<=this.prev&&i.call(n,"finallyLoc")&&this.prev<n.finallyLoc){var o=n;break}}o&&("break"===t||"continue"===t)&&o.tryLoc<=r&&r<=o.finallyLoc&&(o=null);var a=o?o.completion:{};return a.type=t,a.arg=r,o?(this.method="next",this.next=o.finallyLoc,m):this.complete(a)},complete:function(t,r){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&r&&(this.next=r),m},finish:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.finallyLoc===t)return this.complete(e.completion,e.afterLoc),N(e),m}},catch:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.tryLoc===t){var n=e.completion;if("throw"===n.type){var o=n.arg;N(e)}return o}}throw Error("illegal catch attempt")},delegateYield:function(r,e,n){return this.delegate={iterator:G(r),resultName:e,nextLoc:n},"next"===this.method&&(this.arg=t),m}},r}function i(t,r,e,n,o,i,a){try{var c=t[i](a),u=c.value}catch(t){return void e(t)}c.done?r(u):Promise.resolve(u).then(n,o)}function a(t){return function(){var r=this,e=arguments;return new Promise((function(n,o){var a=t.apply(r,e);function c(t){i(a,n,o,c,u,"next",t)}function u(t){i(a,n,o,c,u,"throw",t)}c(void 0)}))}}var c=e(603),u=function(){var t=a(o().mark((function t(r,e,n){var i;return o().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,c(e,1,n);case 2:return i=t.sent,t.abrupt("return",i.recognize(r).finally(a(o().mark((function t(){return o().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,i.terminate();case 2:case"end":return t.stop()}}),t)})))));case 4:case"end":return t.stop()}}),t)})));return function(r,e,n){return t.apply(this,arguments)}}(),f=function(){var t=a(o().mark((function t(r,e){var n;return o().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,c("osd",0,e);case 2:return n=t.sent,t.abrupt("return",n.detect(r).finally(a(o().mark((function t(){return o().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,n.terminate();case 2:case"end":return t.stop()}}),t)})))));case 4:case"end":return t.stop()}}),t)})));return function(r,e){return t.apply(this,arguments)}}();t.exports={recognize:u,detect:f}},603:(t,r,e)=>{"use strict";function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}var o=["logger","errorHandler"];function i(){i=function(){return r};var t,r={},e=Object.prototype,o=e.hasOwnProperty,a=Object.defineProperty||function(t,r,e){t[r]=e.value},c="function"==typeof Symbol?Symbol:{},u=c.iterator||"@@iterator",f=c.asyncIterator||"@@asyncIterator",s=c.toStringTag||"@@toStringTag";function l(t,r,e){return Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}),t[r]}try{l({},"")}catch(t){l=function(t,r,e){return t[r]=e}}function h(t,r,e,n){var o=r&&r.prototype instanceof b?r:b,i=Object.create(o.prototype),c=new A(n||[]);return a(i,"_invoke",{value:_(t,e,c)}),i}function p(t,r,e){try{return{type:"normal",arg:t.call(r,e)}}catch(t){return{type:"throw",arg:t}}}r.wrap=h;var y="suspendedStart",v="suspendedYield",d="executing",g="completed",m={};function b(){}function w(){}function L(){}var x={};l(x,u,(function(){return this}));var E=Object.getPrototypeOf,O=E&&E(E(G([])));O&&O!==e&&o.call(O,u)&&(x=O);var S=L.prototype=b.prototype=Object.create(x);function j(t){["next","throw","return"].forEach((function(r){l(t,r,(function(t){return this._invoke(r,t)}))}))}function P(t,r){function e(i,a,c,u){var f=p(t[i],t,a);if("throw"!==f.type){var s=f.arg,l=s.value;return l&&"object"==n(l)&&o.call(l,"__await")?r.resolve(l.__await).then((function(t){e("next",t,c,u)}),(function(t){e("throw",t,c,u)})):r.resolve(l).then((function(t){s.value=t,c(s)}),(function(t){return e("throw",t,c,u)}))}u(f.arg)}var i;a(this,"_invoke",{value:function(t,n){function o(){return new r((function(r,o){e(t,n,r,o)}))}return i=i?i.then(o,o):o()}})}function _(r,e,n){var o=y;return function(i,a){if(o===d)throw Error("Generator is already running");if(o===g){if("throw"===i)throw a;return{value:t,done:!0}}for(n.method=i,n.arg=a;;){var c=n.delegate;if(c){var u=k(c,n);if(u){if(u===m)continue;return u}}if("next"===n.method)n.sent=n._sent=n.arg;else if("throw"===n.method){if(o===y)throw o=g,n.arg;n.dispatchException(n.arg)}else"return"===n.method&&n.abrupt("return",n.arg);o=d;var f=p(r,e,n);if("normal"===f.type){if(o=n.done?g:v,f.arg===m)continue;return{value:f.arg,done:n.done}}"throw"===f.type&&(o=g,n.method="throw",n.arg=f.arg)}}}function k(r,e){var n=e.method,o=r.iterator[n];if(o===t)return e.delegate=null,"throw"===n&&r.iterator.return&&(e.method="return",e.arg=t,k(r,e),"throw"===e.method)||"return"!==n&&(e.method="throw",e.arg=new TypeError("The iterator does not provide a '"+n+"' method")),m;var i=p(o,r.iterator,e.arg);if("throw"===i.type)return e.method="throw",e.arg=i.arg,e.delegate=null,m;var a=i.arg;return a?a.done?(e[r.resultName]=a.value,e.next=r.nextLoc,"return"!==e.method&&(e.method="next",e.arg=t),e.delegate=null,m):a:(e.method="throw",e.arg=new TypeError("iterator result is not an object"),e.delegate=null,m)}function T(t){var r={tryLoc:t[0]};1 in t&&(r.catchLoc=t[1]),2 in t&&(r.finallyLoc=t[2],r.afterLoc=t[3]),this.tryEntries.push(r)}function N(t){var r=t.completion||{};r.type="normal",delete r.arg,t.completion=r}function A(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(T,this),this.reset(!0)}function G(r){if(r||""===r){var e=r[u];if(e)return e.call(r);if("function"==typeof r.next)return r;if(!isNaN(r.length)){var i=-1,a=function e(){for(;++i<r.length;)if(o.call(r,i))return e.value=r[i],e.done=!1,e;return e.value=t,e.done=!0,e};return a.next=a}}throw new TypeError(n(r)+" is not iterable")}return w.prototype=L,a(S,"constructor",{value:L,configurable:!0}),a(L,"constructor",{value:w,configurable:!0}),w.displayName=l(L,s,"GeneratorFunction"),r.isGeneratorFunction=function(t){var r="function"==typeof t&&t.constructor;return!!r&&(r===w||"GeneratorFunction"===(r.displayName||r.name))},r.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,L):(t.__proto__=L,l(t,s,"GeneratorFunction")),t.prototype=Object.create(S),t},r.awrap=function(t){return{__await:t}},j(P.prototype),l(P.prototype,f,(function(){return this})),r.AsyncIterator=P,r.async=function(t,e,n,o,i){void 0===i&&(i=Promise);var a=new P(h(t,e,n,o),i);return r.isGeneratorFunction(e)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},j(S),l(S,s,"Generator"),l(S,u,(function(){return this})),l(S,"toString",(function(){return"[object Generator]"})),r.keys=function(t){var r=Object(t),e=[];for(var n in r)e.push(n);return e.reverse(),function t(){for(;e.length;){var n=e.pop();if(n in r)return t.value=n,t.done=!1,t}return t.done=!0,t}},r.values=G,A.prototype={constructor:A,reset:function(r){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(N),!r)for(var e in this)"t"===e.charAt(0)&&o.call(this,e)&&!isNaN(+e.slice(1))&&(this[e]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(r){if(this.done)throw r;var e=this;function n(n,o){return c.type="throw",c.arg=r,e.next=n,o&&(e.method="next",e.arg=t),!!o}for(var i=this.tryEntries.length-1;i>=0;--i){var a=this.tryEntries[i],c=a.completion;if("root"===a.tryLoc)return n("end");if(a.tryLoc<=this.prev){var u=o.call(a,"catchLoc"),f=o.call(a,"finallyLoc");if(u&&f){if(this.prev<a.catchLoc)return n(a.catchLoc,!0);if(this.prev<a.finallyLoc)return n(a.finallyLoc)}else if(u){if(this.prev<a.catchLoc)return n(a.catchLoc,!0)}else{if(!f)throw Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return n(a.finallyLoc)}}}},abrupt:function(t,r){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc<=this.prev&&o.call(n,"finallyLoc")&&this.prev<n.finallyLoc){var i=n;break}}i&&("break"===t||"continue"===t)&&i.tryLoc<=r&&r<=i.finallyLoc&&(i=null);var a=i?i.completion:{};return a.type=t,a.arg=r,i?(this.method="next",this.next=i.finallyLoc,m):this.complete(a)},complete:function(t,r){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&r&&(this.next=r),m},finish:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.finallyLoc===t)return this.complete(e.completion,e.afterLoc),N(e),m}},catch:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.tryLoc===t){var n=e.completion;if("throw"===n.type){var o=n.arg;N(e)}return o}}throw Error("illegal catch attempt")},delegateYield:function(r,e,n){return this.delegate={iterator:G(r),resultName:e,nextLoc:n},"next"===this.method&&(this.arg=t),m}},r}function a(t,r){(null==r||r>t.length)&&(r=t.length);for(var e=0,n=Array(r);e<r;e++)n[e]=t[e];return n}function c(t,r){var e=Object.keys(t);if(Object.getOwnPropertySymbols){var n=Object.getOwnPropertySymbols(t);r&&(n=n.filter((function(r){return Object.getOwnPropertyDescriptor(t,r).enumerable}))),e.push.apply(e,n)}return e}function u(t){for(var r=1;r<arguments.length;r++){var e=null!=arguments[r]?arguments[r]:{};r%2?c(Object(e),!0).forEach((function(r){f(t,r,e[r])})):Object.getOwnPropertyDescriptors?Object.defineProperties(t,Object.getOwnPropertyDescriptors(e)):c(Object(e)).forEach((function(r){Object.defineProperty(t,r,Object.getOwnPropertyDescriptor(e,r))}))}return t}function f(t,r,e){return(r=function(t){var r=function(t){if("object"!=n(t)||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var e=r.call(t,"string");if("object"!=n(e))return e;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t);return"symbol"==n(r)?r:r+""}(r))in t?Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}):t[r]=e,t}function s(t,r){if(null==t)return{};var e,n,o=function(t,r){if(null==t)return{};var e={};for(var n in t)if({}.hasOwnProperty.call(t,n)){if(-1!==r.indexOf(n))continue;e[n]=t[n]}return e}(t,r);if(Object.getOwnPropertySymbols){var i=Object.getOwnPropertySymbols(t);for(n=0;n<i.length;n++)e=i[n],-1===r.indexOf(e)&&{}.propertyIsEnumerable.call(t,e)&&(o[e]=t[e])}return o}function l(t,r,e,n,o,i,a){try{var c=t[i](a),u=c.value}catch(t){return void e(t)}c.done?r(u):Promise.resolve(u).then(n,o)}function h(t){return function(){var r=this,e=arguments;return new Promise((function(n,o){var i=t.apply(r,e);function a(t){l(i,n,o,a,c,"next",t)}function c(t){l(i,n,o,a,c,"throw",t)}a(void 0)}))}}var p=e(35),y=e(910),v=e(65).log,d=e(70),g=e(972),m=e(523),b=m.defaultOptions,w=m.spawnWorker,L=m.terminateWorker,x=m.onMessage,E=m.loadImage,O=m.send,S=0;t.exports=h(i().mark((function t(){var r,e,n,c,f,l,m,j,P,_,k,T,N,A,G,I,F,R,D,M,C,U,Y,B,H,K,W,z,J,V,Z,Q,q,X,$=arguments;return i().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return r=$.length>0&&void 0!==$[0]?$[0]:"eng",e=$.length>1&&void 0!==$[1]?$[1]:g.LSTM_ONLY,n=$.length>2&&void 0!==$[2]?$[2]:{},c=$.length>3&&void 0!==$[3]?$[3]:{},f=d("Worker",S),l=p(u(u({},b),n)),m=l.logger,j=l.errorHandler,P=s(l,o),_={},k="string"==typeof r?r.split("+"):r,T=e,N=c,A=[g.DEFAULT,g.LSTM_ONLY].includes(e)&&!P.legacyCore,F=new Promise((function(t,r){I=t,G=r})),R=function(t){G(t.message)},(D=w(P)).onerror=R,S+=1,M=function(t){var r=t.id,e=t.action,n=t.payload;return new Promise((function(t,o){v("[".concat(f,"]: Start ").concat(r,", action=").concat(e));var i="".concat(e,"-").concat(r);_[i]={resolve:t,reject:o},O(D,{workerId:f,jobId:r,action:e,payload:n})}))},C=function(){return console.warn("`load` is depreciated and should be removed from code (workers now come pre-loaded)")},U=function(t){return M(y({id:t,action:"load",payload:{options:{lstmOnly:A,corePath:P.corePath,logging:P.logging}}}))},Y=function(t,r,e){return M(y({id:e,action:"FS",payload:{method:"writeFile",args:[t,r]}}))},B=function(t,r){return M(y({id:r,action:"FS",payload:{method:"readFile",args:[t,{encoding:"utf8"}]}}))},H=function(t,r){return M(y({id:r,action:"FS",payload:{method:"unlink",args:[t]}}))},K=function(t,r,e){return M(y({id:e,action:"FS",payload:{method:t,args:r}}))},W=function(t,r){return M(y({id:r,action:"loadLanguage",payload:{langs:t,options:{langPath:P.langPath,dataPath:P.dataPath,cachePath:P.cachePath,cacheMethod:P.cacheMethod,gzip:P.gzip,lstmOnly:[g.DEFAULT,g.LSTM_ONLY].includes(T)&&!P.legacyLang}}}))},z=function(t,r,e,n){return M(y({id:n,action:"initialize",payload:{langs:t,oem:r,config:e}}))},J=function(){var t=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"eng",r=arguments.length>1?arguments[1]:void 0,e=arguments.length>2?arguments[2]:void 0,n=arguments.length>3?arguments[3]:void 0;if(A&&[g.TESSERACT_ONLY,g.TESSERACT_LSTM_COMBINED].includes(r))throw Error("Legacy model requested but code missing.");var o=r||T;T=o;var i=e||N;N=i;var c,u=("string"==typeof t?t.split("+"):t).filter((function(t){return!k.includes(t)}));return k.push.apply(k,function(t){if(Array.isArray(t))return a(t)}(c=u)||function(t){if("undefined"!=typeof Symbol&&null!=t[Symbol.iterator]||null!=t["@@iterator"])return Array.from(t)}(c)||function(t,r){if(t){if("string"==typeof t)return a(t,r);var e={}.toString.call(t).slice(8,-1);return"Object"===e&&t.constructor&&(e=t.constructor.name),"Map"===e||"Set"===e?Array.from(t):"Arguments"===e||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(e)?a(t,r):void 0}}(c)||function(){throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")}()),u.length>0?W(u,n).then((function(){return z(t,o,i,n)})):z(t,o,i,n)},V=function(){return M(y({id:arguments.length>1?arguments[1]:void 0,action:"setParameters",payload:{params:arguments.length>0&&void 0!==arguments[0]?arguments[0]:{}}}))},Z=function(){var t=h(i().mark((function t(r){var e,n,o,a=arguments;return i().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return e=a.length>1&&void 0!==a[1]?a[1]:{},n=a.length>2&&void 0!==a[2]?a[2]:{text:!0},o=a.length>3?a[3]:void 0,t.t0=M,t.t1=y,t.t2=o,t.next=8,E(r);case 8:return t.t3=t.sent,t.t4=e,t.t5=n,t.t6={image:t.t3,options:t.t4,output:t.t5},t.t7={id:t.t2,action:"recognize",payload:t.t6},t.t8=(0,t.t1)(t.t7),t.abrupt("return",(0,t.t0)(t.t8));case 15:case"end":return t.stop()}}),t)})));return function(r){return t.apply(this,arguments)}}(),Q=function(){var t=h(i().mark((function t(r,e){return i().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:if(!A){t.next=2;break}throw Error("`worker.detect` requires Legacy model, which was not loaded.");case 2:return t.t0=M,t.t1=y,t.t2=e,t.next=7,E(r);case 7:return t.t3=t.sent,t.t4={image:t.t3},t.t5={id:t.t2,action:"detect",payload:t.t4},t.t6=(0,t.t1)(t.t5),t.abrupt("return",(0,t.t0)(t.t6));case 12:case"end":return t.stop()}}),t)})));return function(r,e){return t.apply(this,arguments)}}(),q=function(){var t=h(i().mark((function t(){return i().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return null!==D&&(L(D),D=null),t.abrupt("return",Promise.resolve());case 2:case"end":return t.stop()}}),t)})));return function(){return t.apply(this,arguments)}}(),x(D,(function(t){var r=t.workerId,e=t.jobId,n=t.status,o=t.action,i=t.data,a="".concat(o,"-").concat(e);if("resolve"===n)v("[".concat(r,"]: Complete ").concat(e)),_[a].resolve({jobId:e,data:i}),delete _[a];else if("reject"===n){if(_[a].reject(i),delete _[a],"load"===o&&G(i),!j)throw Error(i);j(i)}else"progress"===n&&m(u(u({},i),{},{userJobId:e}))})),X={id:f,worker:D,load:C,writeText:Y,readText:B,removeFile:H,FS:K,reinitialize:J,setParameters:V,recognize:Z,detect:Q,terminate:q},U().then((function(){return W(r)})).then((function(){return z(r,e,c)})).then((function(){return I(X)})).catch((function(){})),t.abrupt("return",F);case 34:case"end":return t.stop()}}),t)})))},727:t=>{"use strict";t.exports=function(t,r){t.onmessage=function(t){var e=t.data;r(e)}}},753:t=>{"use strict";function r(t){return r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},r(t)}function e(){e=function(){return n};var t,n={},o=Object.prototype,i=o.hasOwnProperty,a=Object.defineProperty||function(t,r,e){t[r]=e.value},c="function"==typeof Symbol?Symbol:{},u=c.iterator||"@@iterator",f=c.asyncIterator||"@@asyncIterator",s=c.toStringTag||"@@toStringTag";function l(t,r,e){return Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}),t[r]}try{l({},"")}catch(t){l=function(t,r,e){return t[r]=e}}function h(t,r,e,n){var o=r&&r.prototype instanceof b?r:b,i=Object.create(o.prototype),c=new A(n||[]);return a(i,"_invoke",{value:_(t,e,c)}),i}function p(t,r,e){try{return{type:"normal",arg:t.call(r,e)}}catch(t){return{type:"throw",arg:t}}}n.wrap=h;var y="suspendedStart",v="suspendedYield",d="executing",g="completed",m={};function b(){}function w(){}function L(){}var x={};l(x,u,(function(){return this}));var E=Object.getPrototypeOf,O=E&&E(E(G([])));O&&O!==o&&i.call(O,u)&&(x=O);var S=L.prototype=b.prototype=Object.create(x);function j(t){["next","throw","return"].forEach((function(r){l(t,r,(function(t){return this._invoke(r,t)}))}))}function P(t,e){function n(o,a,c,u){var f=p(t[o],t,a);if("throw"!==f.type){var s=f.arg,l=s.value;return l&&"object"==r(l)&&i.call(l,"__await")?e.resolve(l.__await).then((function(t){n("next",t,c,u)}),(function(t){n("throw",t,c,u)})):e.resolve(l).then((function(t){s.value=t,c(s)}),(function(t){return n("throw",t,c,u)}))}u(f.arg)}var o;a(this,"_invoke",{value:function(t,r){function i(){return new e((function(e,o){n(t,r,e,o)}))}return o=o?o.then(i,i):i()}})}function _(r,e,n){var o=y;return function(i,a){if(o===d)throw Error("Generator is already running");if(o===g){if("throw"===i)throw a;return{value:t,done:!0}}for(n.method=i,n.arg=a;;){var c=n.delegate;if(c){var u=k(c,n);if(u){if(u===m)continue;return u}}if("next"===n.method)n.sent=n._sent=n.arg;else if("throw"===n.method){if(o===y)throw o=g,n.arg;n.dispatchException(n.arg)}else"return"===n.method&&n.abrupt("return",n.arg);o=d;var f=p(r,e,n);if("normal"===f.type){if(o=n.done?g:v,f.arg===m)continue;return{value:f.arg,done:n.done}}"throw"===f.type&&(o=g,n.method="throw",n.arg=f.arg)}}}function k(r,e){var n=e.method,o=r.iterator[n];if(o===t)return e.delegate=null,"throw"===n&&r.iterator.return&&(e.method="return",e.arg=t,k(r,e),"throw"===e.method)||"return"!==n&&(e.method="throw",e.arg=new TypeError("The iterator does not provide a '"+n+"' method")),m;var i=p(o,r.iterator,e.arg);if("throw"===i.type)return e.method="throw",e.arg=i.arg,e.delegate=null,m;var a=i.arg;return a?a.done?(e[r.resultName]=a.value,e.next=r.nextLoc,"return"!==e.method&&(e.method="next",e.arg=t),e.delegate=null,m):a:(e.method="throw",e.arg=new TypeError("iterator result is not an object"),e.delegate=null,m)}function T(t){var r={tryLoc:t[0]};1 in t&&(r.catchLoc=t[1]),2 in t&&(r.finallyLoc=t[2],r.afterLoc=t[3]),this.tryEntries.push(r)}function N(t){var r=t.completion||{};r.type="normal",delete r.arg,t.completion=r}function A(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(T,this),this.reset(!0)}function G(e){if(e||""===e){var n=e[u];if(n)return n.call(e);if("function"==typeof e.next)return e;if(!isNaN(e.length)){var o=-1,a=function r(){for(;++o<e.length;)if(i.call(e,o))return r.value=e[o],r.done=!1,r;return r.value=t,r.done=!0,r};return a.next=a}}throw new TypeError(r(e)+" is not iterable")}return w.prototype=L,a(S,"constructor",{value:L,configurable:!0}),a(L,"constructor",{value:w,configurable:!0}),w.displayName=l(L,s,"GeneratorFunction"),n.isGeneratorFunction=function(t){var r="function"==typeof t&&t.constructor;return!!r&&(r===w||"GeneratorFunction"===(r.displayName||r.name))},n.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,L):(t.__proto__=L,l(t,s,"GeneratorFunction")),t.prototype=Object.create(S),t},n.awrap=function(t){return{__await:t}},j(P.prototype),l(P.prototype,f,(function(){return this})),n.AsyncIterator=P,n.async=function(t,r,e,o,i){void 0===i&&(i=Promise);var a=new P(h(t,r,e,o),i);return n.isGeneratorFunction(r)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},j(S),l(S,s,"Generator"),l(S,u,(function(){return this})),l(S,"toString",(function(){return"[object Generator]"})),n.keys=function(t){var r=Object(t),e=[];for(var n in r)e.push(n);return e.reverse(),function t(){for(;e.length;){var n=e.pop();if(n in r)return t.value=n,t.done=!1,t}return t.done=!0,t}},n.values=G,A.prototype={constructor:A,reset:function(r){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(N),!r)for(var e in this)"t"===e.charAt(0)&&i.call(this,e)&&!isNaN(+e.slice(1))&&(this[e]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(r){if(this.done)throw r;var e=this;function n(n,o){return c.type="throw",c.arg=r,e.next=n,o&&(e.method="next",e.arg=t),!!o}for(var o=this.tryEntries.length-1;o>=0;--o){var a=this.tryEntries[o],c=a.completion;if("root"===a.tryLoc)return n("end");if(a.tryLoc<=this.prev){var u=i.call(a,"catchLoc"),f=i.call(a,"finallyLoc");if(u&&f){if(this.prev<a.catchLoc)return n(a.catchLoc,!0);if(this.prev<a.finallyLoc)return n(a.finallyLoc)}else if(u){if(this.prev<a.catchLoc)return n(a.catchLoc,!0)}else{if(!f)throw Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return n(a.finallyLoc)}}}},abrupt:function(t,r){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc<=this.prev&&i.call(n,"finallyLoc")&&this.prev<n.finallyLoc){var o=n;break}}o&&("break"===t||"continue"===t)&&o.tryLoc<=r&&r<=o.finallyLoc&&(o=null);var a=o?o.completion:{};return a.type=t,a.arg=r,o?(this.method="next",this.next=o.finallyLoc,m):this.complete(a)},complete:function(t,r){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&r&&(this.next=r),m},finish:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.finallyLoc===t)return this.complete(e.completion,e.afterLoc),N(e),m}},catch:function(t){for(var r=this.tryEntries.length-1;r>=0;--r){var e=this.tryEntries[r];if(e.tryLoc===t){var n=e.completion;if("throw"===n.type){var o=n.arg;N(e)}return o}}throw Error("illegal catch attempt")},delegateYield:function(r,e,n){return this.delegate={iterator:G(r),resultName:e,nextLoc:n},"next"===this.method&&(this.arg=t),m}},n}function n(t,r,e,n,o,i,a){try{var c=t[i](a),u=c.value}catch(t){return void e(t)}c.done?r(u):Promise.resolve(u).then(n,o)}t.exports=function(){var t,r=(t=e().mark((function t(r,n){return e().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:r.postMessage(n);case 1:case"end":return t.stop()}}),t)})),function(){var r=this,e=arguments;return new Promise((function(o,i){var a=t.apply(r,e);function c(t){n(a,o,i,c,u,"next",t)}function u(t){n(a,o,i,c,u,"throw",t)}c(void 0)}))});return function(t,e){return r.apply(this,arguments)}}()},830:(t,r,e)=>{"use strict";function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}function o(t,r){var e=Object.keys(t);if(Object.getOwnPropertySymbols){var n=Object.getOwnPropertySymbols(t);r&&(n=n.filter((function(r){return Object.getOwnPropertyDescriptor(t,r).enumerable}))),e.push.apply(e,n)}return e}function i(t){for(var r=1;r<arguments.length;r++){var e=null!=arguments[r]?arguments[r]:{};r%2?o(Object(e),!0).forEach((function(r){a(t,r,e[r])})):Object.getOwnPropertyDescriptors?Object.defineProperties(t,Object.getOwnPropertyDescriptors(e)):o(Object(e)).forEach((function(r){Object.defineProperty(t,r,Object.getOwnPropertyDescriptor(e,r))}))}return t}function a(t,r,e){return(r=function(t){var r=function(t){if("object"!=n(t)||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var e=r.call(t,"string");if("object"!=n(e))return e;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t);return"symbol"==n(r)?r:r+""}(r))in t?Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}):t[r]=e,t}var c=e(330).rE,u=e(286);t.exports=i(i({},u),{},{workerPath:"https://cdn.jsdelivr.net/npm/tesseract.js@v".concat(c,"/dist/worker.min.js")})},862:t=>{"use strict";t.exports=function(t){t.terminate()}},877:(t,r,e)=>{"use strict";function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}function o(t,r){var e=Object.keys(t);if(Object.getOwnPropertySymbols){var n=Object.getOwnPropertySymbols(t);r&&(n=n.filter((function(r){return Object.getOwnPropertyDescriptor(t,r).enumerable}))),e.push.apply(e,n)}return e}function i(t,r,e){return(r=function(t){var r=function(t){if("object"!=n(t)||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var e=r.call(t,"string");if("object"!=n(e))return e;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t);return"symbol"==n(r)?r:r+""}(r))in t?Object.defineProperty(t,r,{value:e,enumerable:!0,configurable:!0,writable:!0}):t[r]=e,t}e(30);var a=e(364),c=e(603),u=e(535),f=e(192),s=e(972),l=e(971),h=e(65).setLogging;t.exports=function(t){for(var r=1;r<arguments.length;r++){var e=null!=arguments[r]?arguments[r]:{};r%2?o(Object(e),!0).forEach((function(r){i(t,r,e[r])})):Object.getOwnPropertyDescriptors?Object.defineProperties(t,Object.getOwnPropertyDescriptors(e)):o(Object(e)).forEach((function(r){Object.defineProperty(t,r,Object.getOwnPropertyDescriptor(e,r))}))}return t}({languages:f,OEM:s,PSM:l,createScheduler:a,createWorker:c,setLogging:h},u)},910:(t,r,e)=>{"use strict";var n=e(70),o=0;t.exports=function(t){var r=t.id,e=t.action,i=t.payload,a=void 0===i?{}:i,c=r;return void 0===c&&(c=n("Job",o),o+=1),{id:c,action:e,payload:a}}},938:t=>{"use strict";function r(t){return r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},r(t)}t.exports=function(t){var e={};return"undefined"!=typeof WorkerGlobalScope?e.type="webworker":"object"===("undefined"==typeof document?"undefined":r(document))?e.type="browser":"object"===("undefined"==typeof process?"undefined":r(process))&&(e.type="node"),void 0===t?e:e[t]}},971:t=>{"use strict";t.exports={OSD_ONLY:"0",AUTO_OSD:"1",AUTO_ONLY:"2",AUTO:"3",SINGLE_COLUMN:"4",SINGLE_BLOCK_VERT_TEXT:"5",SINGLE_BLOCK:"6",SINGLE_LINE:"7",SINGLE_WORD:"8",CIRCLE_WORD:"9",SINGLE_CHAR:"10",SPARSE_TEXT:"11",SPARSE_TEXT_OSD:"12",RAW_LINE:"13"}},972:t=>{"use strict";t.exports={TESSERACT_ONLY:0,LSTM_ONLY:1,TESSERACT_LSTM_COMBINED:2,DEFAULT:3}}},r={};function e(n){var o=r[n];if(void 0!==o)return o.exports;var i=r[n]={id:n,loaded:!1,exports:{}};return t[n].call(i.exports,i,i.exports,e),i.loaded=!0,i.exports}return e.nmd=t=>(t.paths=[],t.children||(t.children=[]),t),e(877)})()));
+//# sourceMappingURL=tesseract.min.js.map
+</script>
+<script defer src="ocr.js"></script>
+<script >
+const pokemonNames = ["Bisasam", "Bisaknosp", "Bisaflor", "Glumanda", "Glutexo", "Glurak", "Schiggy", "Schillok", "Turtok", "Raupy", "Safcon", "Smettbo", "Hornliu", "Kokuna", "Bibor", "Taubsi", "Tauboga", "Tauboss", "Rattfratz", "Rattikarl", "Habitak", "Ibitak", "Rettan", "Arbok", "Pikachu", "Raichu", "Sandan", "Sandamer", "Nidoran♀", "Nidorina", "Nidoqueen", "Nidoran♂", "Nidorino", "Nidoking", "Piepi", "Pixi", "Vulpix", "Vulnona", "Pummeluff", "Knuddeluff", "Zubat", "Golbat", "Myrapla", "Duflor", "Giflor", "Paras", "Parasek", "Bluzuk", "Omot", "Digda", "Digdri", "Mauzi", "Snobilikat", "Enton", "Entoron", "Menki", "Rasaff", "Fukano", "Arkani", "Quapsel", "Quaputzi", "Quappo", "Abra", "Kadabra", "Simsala", "Machollo", "Maschock", "Machomei", "Knofensa", "Ultrigaria", "Sarzenia", "Tentacha", "Tentoxa", "Kleinstein", "Georok", "Geowaz", "Ponita", "Gallopa", "Flegmon", "Lahmus", "Magnetilo", "Magneton", "Porenta", "Dodu", "Dodri", "Jurob", "Jugong", "Sleima", "Sleimok", "Muschas", "Austos", "Nebulak", "Alpollo", "Gengar", "Onix", "Traumato", "Hypno", "Krabby", "Kingler", "Voltobal", "Lektrobal", "Owei", "Kokowei", "Tragosso", "Knogga", "Kicklee", "Nockchan", "Schlurp", "Smogon", "Smogmog", "Rihorn", "Rizeros", "Chaneira", "Tangela", "Kangama", "Seeper", "Seemon", "Goldini", "Golking", "Sterndu", "Starmie", "Pantimos", "Sichlor", "Rossana", "Elektek", "Magmar", "Pinsir", "Tauros", "Karpador", "Garados", "Lapras", "Ditto", "Evoli", "Aquana", "Blitza", "Flamara", "Porygon", "Amonitas", "Amoroso", "Kabuto", "Kabutops", "Aerodactyl", "Relaxo", "Arktos", "Zapdos", "Lavados", "Dratini", "Dragonir", "Dragoran", "Mewtu", "Mew", "Endivie", "Lorblatt", "Meganie", "Feurigel", "Igelavar", "Tornupto", "Karnimani", "Tyracroc", "Impergator", "Wiesor", "Wiesenior", "Hoothoot", "Noctuh", "Ledyba", "Ledian", "Webarak", "Ariados", "Iksbat", "Lampi", "Lanturn", "Pichu", "Pii", "Fluffeluff", "Togepi", "Togetic", "Natu", "Xatu", "Voltilamm", "Waaty", "Ampharos", "Blubella", "Marill", "Azumarill", "Mogelbaum", "Quaxo", "Hoppspross", "Hubelupf", "Papungha", "Griffel", "Sonnkern", "Sonnflora", "Yanma", "Felino", "Morlord", "Psiana", "Nachtara", "Kramurx", "Laschoking", "Traunfugil", "Icognito", "Woingenau", "Girafarig", "Tannza", "Forstellka", "Dummisel", "Skorgla", "Stahlos", "Snubbull", "Granbull", "Baldorfish", "Scherox", "Pottrott", "Skaraborn", "Sniebel", "Teddiursa", "Ursaring", "Schneckmag", "Magcargo", "Quiekel", "Keifel", "Corasonn", "Remoraid", "Octillery", "Botogel", "Mantax", "Panzaeron", "Hunduster", "Hundemon", "Seedraking", "Phanpy", "Donphan", "Porygon2", "Damhirplex", "Farbeagle", "Rabauz", "Kapoera", "Kussilla", "Elekid", "Magby", "Miltank", "Heiteira", "Raikou", "Entei", "Suicune", "Larvitar", "Pupitar", "Despotar", "Lugia", "Ho-Oh", "Celebi", "Geckarbor", "Reptain", "Gewaldro", "Flemmli", "Jungglut", "Lohgock", "Hydropi", "Moorabbel", "Sumpex", "Fiffyen", "Magnayen", "Zigzachs", "Geradaks", "Waumpel", "Schaloko", "Papinella", "Panekon", "Pudox", "Loturzel", "Lombrero", "Kappalores", "Samurzel", "Blanas", "Tengulist", "Schwalbini", "Schwalboss", "Wingull", "Pelipper", "Trasla", "Kirlia", "Guardevoir", "Gehweiher", "Maskeregen", "Knilz", "Kapilz", "Bummelz", "Muntier", "Letarking", "Nincada", "Ninjask", "Ninjatom", "Flurmel", "Krakeelo", "Krawumms", "Makuhita", "Hariyama", "Azurill", "Nasgnet", "Eneco", "Enekoro", "Zobiris", "Flunkifer", "Stollunior", "Stollrak", "Stolloss", "Meditie", "Meditalis", "Frizelbliz", "Voltenso", "Plusle", "Minun", "Volbeat", "Illumise", "Roselia", "Schluppuck", "Schlukwech", "Kanivanha", "Tohaido", "Wailmer", "Wailord", "Camaub", "Camerupt", "Qurtel", "Spoink", "Groink", "Pandir", "Knacklion", "Vibrava", "Libelldra", "Tuska", "Noktuska", "Wablu", "Altaria", "Sengo", "Vipitis", "Lunastein", "Sonnfel", "Schmerbe", "Welsar", "Krebscorps", "Krebutack", "Puppance", "Lepumentas", "Liliep", "Wielie", "Anorith", "Armaldo", "Barschwa", "Milotic", "Formeo", "Kecleon", "Shuppet", "Banette", "Zwirrlicht", "Zwirrklop", "Tropius", "Palimpalim", "Absol", "Isso", "Schneppke", "Firnontor", "Seemops", "Seejong", "Walraisa", "Perlu", "Aalabyss", "Saganabyss", "Relicanth", "Liebiskus", "Kindwurm", "Draschel", "Brutalanda", "Tanhel", "Metang", "Metagross", "Regirock", "Regice", "Registeel", "Latias", "Latios", "Kyogre", "Groudon", "Rayquaza", "Jirachi", "Deoxys", "Chelast", "Chelcarain", "Chelterrar", "Panflam", "Panpyro", "Panferno", "Plinfa", "Pliprin", "Impoleon", "Staralili", "Staravia", "Staraptor", "Bidiza", "Bidifas", "Zirpurze", "Zirpeise", "Sheinux", "Luxio", "Luxtra", "Knospi", "Roserade", "Koknodon", "Rameidon", "Schilterus", "Bollterus", "Burmy", "Burmadame", "Moterpel", "Wadribie", "Honweisel", "Pachirisu", "Bamelin", "Bojelin", "Kikugi", "Kinoso", "Schalellos", "Gastrodon", "Ambidiffel", "Driftlon", "Drifzepeli", "Haspiror", "Schlapor", "Traunmagil", "Kramshef", "Charmian", "Shnurgarst", "Klingplim", "Skunkapuh", "Skuntank", "Bronzel", "Bronzong", "Mobai", "Pantimimi", "Wonneira", "Plaudagei", "Kryppuk", "Kaumalat", "Knarksel", "Knakrack", "Mampfaxo", "Riolu", "Lucario", "Hippopotas", "Hippoterus", "Pionskora", "Piondragi", "Glibunkel", "Toxiquak", "Venuflibis", "Finneon", "Lumineon", "Mantirps", "Shnebedeck", "Rexblisar", "Snibunna", "Magnezone", "Schlurplek", "Rihornior", "Tangoloss", "Elevoltek", "Magbrant", "Togekiss", "Yanmega", "Folipurba", "Glaziola", "Skorgro", "Mamutel", "Porygon-Z", "Galagladi", "Voluminas", "Zwirrfinst", "Frosdedje", "Rotom", "Selfe", "Vesprit", "Tobutz", "Dialga", "Palkia", "Heatran", "Regigigas", "Giratina", "Cresselia", "Phione", "Manaphy", "Darkrai", "Shaymin", "Arceus", "Victini", "Serpifeu", "Efoserp", "Serpiroyal", "Floink", "Ferkokel", "Flambirex", "Ottaro", "Zwottronin", "Admurai", "Nagelotz", "Kukmarda", "Yorkleff", "Terribark", "Bissbark", "Felilou", "Kleoparda", "Vegimak", "Vegichita", "Grillmak", "Grillchita", "Sodamak", "Sodachita", "Somniam", "Somnivora", "Dusselgurr", "Navitaub", "Fasasnob", "Elezeba", "Zebritz", "Kiesling", "Sedimantur", "Brockoloss", "Fleknoil", "Fletiamo", "Rotomurf", "Stalobor", "Ohrdoch", "Praktibalk", "Strepoli", "Meistagrif", "Schallquap", "Mebrana", "Branawarz", "Jiutesto", "Karadonis", "Strawickl", "Folikon", "Matrifol", "Toxiped", "Rollum", "Cerapendra", "Waumboll", "Elfun", "Lilminip", "Dressella", "Barschuft", "Ganovil", "Rokkaiman", "Rabigator", "Flampion", "Flampivian", "Maracamba", "Lithomith", "Castellith", "Zurrokex", "Irokex", "Symvolara", "Makabaja", "Echnatoll", "Galapaflos", "Karippas", "Flapteryx", "Aeropteryx", "Unratütox", "Deponitox", "Zorua", "Zoroark", "Picochilla", "Chillabell", "Mollimorba", "Hypnomorba", "Morbitesse", "Monozyto", "Mitodos", "Zytomega", "Piccolente", "Swaroness", "Gelatini", "Gelatroppo", "Gelatwino", "Sesokitz", "Kronjuwild", "Emolga", "Laukaps", "Cavalanzas", "Tarnpignon", "Hutsassa", "Quabbel", "Apoquallyp", "Mamolida", "Wattzapf", "Voltula", "Kastadur", "Tentantel", "Klikk", "Kliklak", "Klikdiklak", "Zapplardin", "Zapplalek", "Zapplarang", "Pygraulon", "Megalon", "Lichtel", "Laternecto", "Skelabra", "Milza", "Sharfax", "Maxax", "Petznief", "Siberio", "Frigometri", "Schnuthelm", "Hydragil", "Flunschlik", "Lin-Fu", "Wie-Shu", "Shardrago", "Golbit", "Golgantes", "Gladiantri", "Caesurio", "Bisofank", "Geronimatz", "Washakwil", "Skallyk", "Grypheldis", "Furnifraß", "Fermicula", "Kapuno", "Duodino", "Trikephalo", "Ignivor", "Ramoth", "Kobalium", "Terrakium", "Viridium", "Boreos", "Voltolos", "Reshiram", "Zekrom", "Demeteros", "Kyurem", "Keldeo", "Meloetta", "Genesect", "Igamaro", "Igastarnish", "Brigaron", "Fynx", "Rutena", "Fennexis", "Froxy", "Amphizel", "Quajutsu", "Scoppel", "Grebbit", "Dartiri", "Dartignis", "Fiaro", "Purmel", "Puponcho", "Vivillon", "Leufeo", "Pyroleo", "Flabébé", "Floette", "Florges", "Mähikel", "Chevrumm", "Pam-Pam", "Pandagro", "Coiffwaff", "Psiau", "Psiaugon", "Gramokles", "Duokles", "Durengard", "Parfi", "Parfinesse", "Flauschling", "Sabbaione", "Iscalar", "Calamanero", "Bithora", "Thanathora", "Algitt", "Tandrak", "Scampisto", "Wummer", "Eguana", "Elezard", "Balgoras", "Monargoras", "Amarino", "Amagarga", "Feelinara", "Resladero", "Dedenne", "Rocara", "Viscora", "Viscargot", "Viscogon", "Clavion", "Paragoni", "Trombork", "Irrbis", "Pumpdjinn", "Arktip", "Arktilas", "eF-eM", "UHaFnir", "Xerneas", "Yveltal", "Zygarde", "Diancie", "Hoopa", "Volcanion", "Bauz", "Arboretoss", "Silvarro", "Flamiau", "Miezunder", "Fuegro", "Robball", "Marikeck", "Primarene", "Peppeck", "Trompeck", "Tukanon", "Mangunior", "Manguspektor", "Mabula", "Akkup", "Donarion", "Krabbox", "Krawell", "Choreogel", "Wommel", "Bandelby", "Wuffels", "Wolwerock", "Lusardin", "Garstella", "Aggrostella", "Pampuli", "Pampross", "Araqua", "Aranestro", "Imantis", "Mantidea", "Bubungus", "Lamellux", "Molunk", "Amfira", "Velursi", "Kosturso", "Frubberl", "Frubaila", "Fruyal", "Curelei", "Kommandutan", "Quartermak", "Reißlaus", "Tectass", "Sankabuh", "Colossand", "Gufa", "Typ:Null", "Amigento", "Meteno", "Koalelu", "Tortunator", "Togedemaru", "Mimigma", "Knirfish", "Sen-Long", "Moruda", "Miniras", "Mediras", "Grandiras", "Kapu-Riki", "Kapu-Fala", "Kapu-Toro", "Kapu-Kime", "Cosmog", "Cosmovum", "Solgaleo", "Lunala", "Anego", "Masskito", "Schabelle", "Voltriant", "Kaguron", "Katagami", "Schlingking", "Necrozma", "Magearna", "Marshadow", "Venicro", "Agoyon", "Muramura", "Kopplosio", "Zeraora", "Meltan", "Melmetal", "Chimpep", "Chimstix", "Gortrom", "Hopplo", "Kickerlo", "Liberlo", "Memmeon", "Phlegleon", "Intelleon", "Raffel", "Schlaraffel", "Meikro", "Kranoviz", "Krarmor", "Sensect", "Keradar", "Maritellit", "Kleptifux", "Gaunux", "Cottini", "Cottomi", "Wolly", "Zwollock", "Kamehaps", "Kamalm", "Voldi", "Bellektro", "Klonkett", "Wagong", "Montecarbo", "Knapfel", "Drapfel", "Schlapfel", "Salanga", "Sanaconda", "Urgl", "Pikuda", "Barrakiefa", "Toxel", "Riffex", "Thermopod", "Infernopod", "Klopptopus", "Kaocto", "Fatalitee", "Mortipot", "Brimova", "Brimano", "Silembrim", "Bähmon", "Pelzebub", "Olangaar", "Barrikadax", "Mauzinger", "Gorgasonn", "Lauchzelot", "Pantifrost", "Oghnatoll", "Hokumil", "Pokusan", "Legios", "Britzigel", "Snomnom", "Mottineva", "Humanolith", "Kubuin", "Servol", "Morpeko", "Kupfanti", "Patinaraja", "Lectragon", "Lecryodon", "Pescragon", "Pescryodon", "Duraludon", "Grolldra", "Phandra", "Katapuldra", "Zacian", "Zamazenta", "Endynalos", "Dakuma", "Wulaosu", "Zarude", "Regieleki", "Regidrago", "Polaross", "Phantoross", "Coronospa", "Damythir", "Axantor", "Ursaluna", "Salmagnis", "Snieboss", "Myriador", "Cupidos", "Felori", "Feliospa", "Maskagato", "Krokel", "Lokroko", "Skelokrok", "Kwaks", "Fuentente", "Bailonda", "Ferkuli", "Fragrunz", "Tarundel", "Spinsidias", "Micrick", "Lextremo", "Pamo", "Pamamo", "Pamomamo", "Zwieps", "Famieps", "Hefel", "Backel", "Olini", "Olivinio", "Olithena", "Krawalloro", "Geosali", "Sedisal", "Saltigant", "Knarbon", "Crimanzo", "Azugladis", "Blipp", "Wampitz", "Voltrel", "Voltrean", "Mobtiff", "Mastifioso", "Sproxi", "Affiti", "Weherba", "Horrerba", "Tentagra", "Tenterra", "Klibbe", "Chilingel", "Halupenjo", "Relluk", "Skarabaks", "Flattutu", "Psiopatra", "Forgita", "Tafforgita", "Granforgita", "Schligda", "Schligdri", "Adebom", "Normifin", "Delfinator", "Knattox", "Knattatox", "Mopex", "Schlurm", "Lumispross", "Lumiflora", "Gruff", "Friedwuff", "Flaminkno", "Flaniwal", "Kolowal", "Agiluza", "Heerashai", "Nigiragi", "Epitaff", "Suelord", "Farigiraf", "Dummimisel", "Gladimperio", "Riesenzahn", "Brüllschweif", "Wutpilz", "Flatterhaar", "Kriechflügel", "Sandfell", "Eisenrad", "Eisenbündel", "Eisenhand", "Eisenhals", "Eisenfalter", "Eisendorn", "Frospino", "Cryospino", "Espinodon", "Gierspenst", "Monetigo", "Chongjian", "Baojian", "Dinglu", "Yuyu", "Donnersichel", "Eisenkrieger", "Koraidon", "Miraidon", "Windewoge", "Eisenblatt", "Sirapfel", "Mortcha", "Fatalitcha", "Boninu", "Benesaru", "Beatori", "Ogerpon", "Briduradon", "Hydrapfel", "Keilflamme", "Furienblitz", "Eisenfels", "Eisenhaupt", "Terapagos", "Infamomo"];
+const generations = [
+ ["Generation 1 – Kanto",1,151],["Generation 2 – Johto",152,251],["Generation 3 – Hoenn",252,386],
+ ["Generation 4 – Sinnoh",387,493],["Generation 5 – Einall",494,649],["Generation 6 – Kalos",650,721],
+ ["Generation 7 – Alola",722,809],["Generation 8 – Galar/Hisui",810,905],["Generation 9 – Paldea",906,1025]
+];
+const english=["Bulbasaur","Ivysaur","Venusaur","Charmander","Charmeleon","Charizard","Squirtle","Wartortle","Blastoise","Caterpie","Metapod","Butterfree","Weedle","Kakuna","Beedrill","Pidgey","Pidgeotto","Pidgeot","Rattata","Raticate","Spearow","Fearow","Ekans","Arbok","Pikachu","Raichu","Sandshrew","Sandslash","Nidoran♀","Nidorina","Nidoqueen","Nidoran♂","Nidorino","Nidoking","Clefairy","Clefable","Vulpix","Ninetales","Jigglypuff","Wigglytuff","Zubat","Golbat","Oddish","Gloom","Vileplume","Paras","Parasect","Venonat","Venomoth","Diglett","Dugtrio","Meowth","Persian","Psyduck","Golduck","Mankey","Primeape","Growlithe","Arcanine","Poliwag","Poliwhirl","Poliwrath","Abra","Kadabra","Alakazam","Machop","Machoke","Machamp","Bellsprout","Weepinbell","Victreebel","Tentacool","Tentacruel","Geodude","Graveler","Golem","Ponyta","Rapidash","Slowpoke","Slowbro","Magnemite","Magneton","Farfetch'd","Doduo","Dodrio","Seel","Dewgong","Grimer","Muk","Shellder","Cloyster","Gastly","Haunter","Gengar","Onix","Drowzee","Hypno","Krabby","Kingler","Voltorb","Electrode","Exeggcute","Exeggutor","Cubone","Marowak","Hitmonlee","Hitmonchan","Lickitung","Koffing","Weezing","Rhyhorn","Rhydon","Chansey","Tangela","Kangaskhan","Horsea","Seadra","Goldeen","Seaking","Staryu","Starmie","Mr. Mime","Scyther","Jynx","Electabuzz","Magmar","Pinsir","Tauros","Magikarp","Gyarados","Lapras","Ditto","Eevee","Vaporeon","Jolteon","Flareon","Porygon","Omanyte","Omastar","Kabuto","Kabutops","Aerodactyl","Snorlax","Articuno","Zapdos","Moltres","Dratini","Dragonair","Dragonite","Mewtwo","Mew","Chikorita","Bayleef","Meganium","Cyndaquil","Quilava","Typhlosion","Totodile","Croconaw","Feraligatr","Sentret","Furret","Hoothoot","Noctowl","Ledyba","Ledian","Spinarak","Ariados","Crobat","Chinchou","Lanturn","Pichu","Cleffa","Igglybuff","Togepi","Togetic","Natu","Xatu","Mareep","Flaaffy","Ampharos","Bellossom","Marill","Azumarill","Sudowoodo","Politoed","Hoppip","Skiploom","Jumpluff","Aipom","Sunkern","Sunflora","Yanma","Wooper","Quagsire","Espeon","Umbreon","Murkrow","Slowking","Misdreavus","Unown","Wobbuffet","Girafarig","Pineco","Forretress","Dunsparce","Gligar","Steelix","Snubbull","Granbull","Qwilfish","Scizor","Shuckle","Heracross","Sneasel","Teddiursa","Ursaring","Slugma","Magcargo","Swinub","Piloswine","Corsola","Remoraid","Octillery","Delibird","Mantine","Skarmory","Houndour","Houndoom","Kingdra","Phanpy","Donphan","Porygon2","Stantler","Smeargle","Tyrogue","Hitmontop","Smoochum","Elekid","Magby","Miltank","Blissey","Raikou","Entei","Suicune","Larvitar","Pupitar","Tyranitar","Lugia","Ho-Oh","Celebi","Treecko","Grovyle","Sceptile","Torchic","Combusken","Blaziken","Mudkip","Marshtomp","Swampert","Poochyena","Mightyena","Zigzagoon","Linoone","Wurmple","Silcoon","Beautifly","Cascoon","Dustox","Lotad","Lombre","Ludicolo","Seedot","Nuzleaf","Shiftry","Taillow","Swellow","Wingull","Pelipper","Ralts","Kirlia","Gardevoir","Surskit","Masquerain","Shroomish","Breloom","Slakoth","Vigoroth","Slaking","Nincada","Ninjask","Shedinja","Whismur","Loudred","Exploud","Makuhita","Hariyama","Azurill","Nosepass","Skitty","Delcatty","Sableye","Mawile","Aron","Lairon","Aggron","Meditite","Medicham","Electrike","Manectric","Plusle","Minun","Volbeat","Illumise","Roselia","Gulpin","Swalot","Carvanha","Sharpedo","Wailmer","Wailord","Numel","Camerupt","Torkoal","Spoink","Grumpig","Spinda","Trapinch","Vibrava","Flygon","Cacnea","Cacturne","Swablu","Altaria","Zangoose","Seviper","Lunatone","Solrock","Barboach","Whiscash","Corphish","Crawdaunt","Baltoy","Claydol","Lileep","Cradily","Anorith","Armaldo","Feebas","Milotic","Castform","Kecleon","Shuppet","Banette","Duskull","Dusclops","Tropius","Chimecho","Absol","Wynaut","Snorunt","Glalie","Spheal","Sealeo","Walrein","Clamperl","Huntail","Gorebyss","Relicanth","Luvdisc","Bagon","Shelgon","Salamence","Beldum","Metang","Metagross","Regirock","Regice","Registeel","Latias","Latios","Kyogre","Groudon","Rayquaza","Jirachi","Deoxys","Turtwig","Grotle","Torterra","Chimchar","Monferno","Infernape","Piplup","Prinplup","Empoleon","Starly","Staravia","Staraptor","Bidoof","Bibarel","Kricketot","Kricketune","Shinx","Luxio","Luxray","Budew","Roserade","Cranidos","Rampardos","Shieldon","Bastiodon","Burmy","Wormadam","Mothim","Combee","Vespiquen","Pachirisu","Buizel","Floatzel","Cherubi","Cherrim","Shellos","Gastrodon","Ambipom","Drifloon","Drifblim","Buneary","Lopunny","Mismagius","Honchkrow","Glameow","Purugly","Chingling","Stunky","Skuntank","Bronzor","Bronzong","Bonsly","Mime Jr.","Happiny","Chatot","Spiritomb","Gible","Gabite","Garchomp","Munchlax","Riolu","Lucario","Hippopotas","Hippowdon","Skorupi","Drapion","Croagunk","Toxicroak","Carnivine","Finneon","Lumineon","Mantyke","Snover","Abomasnow","Weavile","Magnezone","Lickilicky","Rhyperior","Tangrowth","Electivire","Magmortar","Togekiss","Yanmega","Leafeon","Glaceon","Gliscor","Mamoswine","Porygon-Z","Gallade","Probopass","Dusknoir","Froslass","Rotom","Uxie","Mesprit","Azelf","Dialga","Palkia","Heatran","Regigigas","Giratina","Cresselia","Phione","Manaphy","Darkrai","Shaymin","Arceus","Victini","Snivy","Servine","Serperior","Tepig","Pignite","Emboar","Oshawott","Dewott","Samurott","Patrat","Watchog","Lillipup","Herdier","Stoutland","Purrloin","Liepard","Pansage","Simisage","Pansear","Simisear","Panpour","Simipour","Munna","Musharna","Pidove","Tranquill","Unfezant","Blitzle","Zebstrika","Roggenrola","Boldore","Gigalith","Woobat","Swoobat","Drilbur","Excadrill","Audino","Timburr","Gurdurr","Conkeldurr","Tympole","Palpitoad","Seismitoad","Throh","Sawk","Sewaddle","Swadloon","Leavanny","Venipede","Whirlipede","Scolipede","Cottonee","Whimsicott","Petilil","Lilligant","Basculin","Sandile","Krokorok","Krookodile","Darumaka","Darmanitan","Maractus","Dwebble","Crustle","Scraggy","Scrafty","Sigilyph","Yamask","Cofagrigus","Tirtouga","Carracosta","Archen","Archeops","Trubbish","Garbodor","Zorua","Zoroark","Minccino","Cinccino","Gothita","Gothorita","Gothitelle","Solosis","Duosion","Reuniclus","Ducklett","Swanna","Vanillite","Vanillish","Vanilluxe","Deerling","Sawsbuck","Emolga","Karrablast","Escavalier","Foongus","Amoonguss","Frillish","Jellicent","Alomomola","Joltik","Galvantula","Ferroseed","Ferrothorn","Klink","Klang","Klinklang","Tynamo","Eelektrik","Eelektross","Elgyem","Beheeyem","Litwick","Lampent","Chandelure","Axew","Fraxure","Haxorus","Cubchoo","Beartic","Cryogonal","Shelmet","Accelgor","Stunfisk","Mienfoo","Mienshao","Druddigon","Golett","Golurk","Pawniard","Bisharp","Bouffalant","Rufflet","Braviary","Vullaby","Mandibuzz","Heatmor","Durant","Deino","Zweilous","Hydreigon","Larvesta","Volcarona","Cobalion","Terrakion","Virizion","Tornadus","Thundurus","Reshiram","Zekrom","Landorus","Kyurem","Keldeo","Meloetta","Genesect","Chespin","Quilladin","Chesnaught","Fennekin","Braixen","Delphox","Froakie","Frogadier","Greninja","Bunnelby","Diggersby","Fletchling","Fletchinder","Talonflame","Scatterbug","Spewpa","Vivillon","Litleo","Pyroar","Flabébé","Floette","Florges","Skiddo","Gogoat","Pancham","Pangoro","Furfrou","Espurr","Meowstic","Honedge","Doublade","Aegislash","Spritzee","Aromatisse","Swirlix","Slurpuff","Inkay","Malamar","Binacle","Barbaracle","Skrelp","Dragalge","Clauncher","Clawitzer","Helioptile","Heliolisk","Tyrunt","Tyrantrum","Amaura","Aurorus","Sylveon","Hawlucha","Dedenne","Carbink","Goomy","Sliggoo","Goodra","Klefki","Phantump","Trevenant","Pumpkaboo","Gourgeist","Bergmite","Avalugg","Noibat","Noivern","Xerneas","Yveltal","Zygarde","Diancie","Hoopa","Volcanion","Rowlet","Dartrix","Decidueye","Litten","Torracat","Incineroar","Popplio","Brionne","Primarina","Pikipek","Trumbeak","Toucannon","Yungoos","Gumshoos","Grubbin","Charjabug","Vikavolt","Crabrawler","Crabominable","Oricorio","Cutiefly","Ribombee","Rockruff","Lycanroc","Wishiwashi","Mareanie","Toxapex","Mudbray","Mudsdale","Dewpider","Araquanid","Fomantis","Lurantis","Morelull","Shiinotic","Salandit","Salazzle","Stufful","Bewear","Bounsweet","Steenee","Tsareena","Comfey","Oranguru","Passimian","Wimpod","Golisopod","Sandygast","Palossand","Pyukumuku","Type: Null","Silvally","Minior","Komala","Turtonator","Togedemaru","Mimikyu","Bruxish","Drampa","Dhelmise","Jangmo-o","Hakamo-o","Kommo-o","Tapu Koko","Tapu Lele","Tapu Bulu","Tapu Fini","Cosmog","Cosmoem","Solgaleo","Lunala","Nihilego","Buzzwole","Pheromosa","Xurkitree","Celesteela","Kartana","Guzzlord","Necrozma","Magearna","Marshadow","Poipole","Naganadel","Stakataka","Blacephalon","Zeraora","Meltan","Melmetal","Grookey","Thwackey","Rillaboom","Scorbunny","Raboot","Cinderace","Sobble","Drizzile","Inteleon","Skwovet","Greedent","Rookidee","Corvisquire","Corviknight","Blipbug","Dottler","Orbeetle","Nickit","Thievul","Gossifleur","Eldegoss","Wooloo","Dubwool","Chewtle","Drednaw","Yamper","Boltund","Rolycoly","Carkol","Coalossal","Applin","Flapple","Appletun","Silicobra","Sandaconda","Cramorant","Arrokuda","Barraskewda","Toxel","Toxtricity","Sizzlipede","Centiskorch","Clobbopus","Grapploct","Sinistea","Polteageist","Hatenna","Hattrem","Hatterene","Impidimp","Morgrem","Grimmsnarl","Obstagoon","Perrserker","Cursola","Sirfetch'd","Mr. Rime","Runerigus","Milcery","Alcremie","Falinks","Pincurchin","Snom","Frosmoth","Stonjourner","Eiscue","Indeedee","Morpeko","Cufant","Copperajah","Dracozolt","Arctozolt","Dracovish","Arctovish","Duraludon","Dreepy","Drakloak","Dragapult","Zacian","Zamazenta","Eternatus","Kubfu","Urshifu","Zarude","Regieleki","Regidrago","Glastrier","Spectrier","Calyrex","Wyrdeer","Kleavor","Ursaluna","Basculegion","Sneasler","Overqwil","Enamorus","Sprigatito","Floragato","Meowscarada","Fuecoco","Crocalor","Skeledirge","Quaxly","Quaxwell","Quaquaval","Lechonk","Oinkologne","Tarountula","Spidops","Nymble","Lokix","Pawmi","Pawmo","Pawmot","Tandemaus","Maushold","Fidough","Dachsbun","Smoliv","Dolliv","Arboliva","Squawkabilly","Nacli","Naclstack","Garganacl","Charcadet","Armarouge","Ceruledge","Tadbulb","Bellibolt","Wattrel","Kilowattrel","Maschiff","Mabosstiff","Shroodle","Grafaiai","Bramblin","Brambleghast","Toedscool","Toedscruel","Klawf","Capsakid","Scovillain","Rellor","Rabsca","Flittle","Espathra","Tinkatink","Tinkatuff","Tinkaton","Wiglett","Wugtrio","Bombirdier","Finizen","Palafin","Varoom","Revavroom","Cyclizar","Orthworm","Glimmet","Glimmora","Greavard","Houndstone","Flamigo","Cetoddle","Cetitan","Veluza","Dondozo","Tatsugiri","Annihilape","Clodsire","Farigiraf","Dudunsparce","Kingambit","Great Tusk","Scream Tail","Brute Bonnet","Flutter Mane","Slither Wing","Sandy Shocks","Iron Treads","Iron Bundle","Iron Hands","Iron Jugulis","Iron Moth","Iron Thorns","Frigibax","Arctibax","Baxcalibur","Gimmighoul","Gholdengo","Wo-Chien","Chien-Pao","Ting-Lu","Chi-Yu","Roaring Moon","Iron Valiant","Koraidon","Miraidon","Walking Wake","Iron Leaves","Dipplin","Poltchageist","Sinistcha","Okidogi","Munkidori","Fezandipiti","Ogerpon","Archaludon","Hydrapple","Gouging Fire","Raging Bolt","Iron Boulder","Iron Crown","Terapagos","Pecharunt"];
+
+</script>
+<script >
+'use strict';
+// Downsampled 3:4 camera frame. The guide spans x=13..167, y=12..228.
+function inspectCard(rgba){
+ const w=180,h=240;
+ function diff(p,q){
+   return (Math.abs(rgba[p]-rgba[q])+Math.abs(rgba[p+1]-rgba[q+1])+Math.abs(rgba[p+2]-rgba[q+2]))/3;
+ }
+ // Seek a consistent straight boundary on each side, allowing a small tilt.
+ function edge(vertical,far){
+   const extent=vertical?w:h, middle=vertical?h/2:w/2, step=vertical?4:w*4;
+   let best={score:0,at:far?extent-12:12,slope:0};
+   for(let inset=5;inset<=(vertical?29:34);inset++){
+     let at=far?extent-inset:inset;
+     for(let k=-3;k<=3;k++){
+       let score=0,passed=0;
+       for(let i=0;i<32;i++){
+         const along=Math.round((i-15.5)*(vertical?5:3.5));
+         const across=at+Math.round(k*along/40);
+         const p=4*(vertical?(middle+along)*w+across:across*w+middle+along);
+         const d=diff(p-2*step,p+2*step);
+         if(d>22)passed++;
+         score+=Math.min(1,d/55);
+       }
+       score=score/32*.55+passed/32*.45-inset*.002;
+       if(score>best.score)best={score,at,slope:k/40};
+     }
+   }
+   return best;
+ }
+ let l=edge(true,false),r=edge(true,true),t=edge(false,false),b=edge(false,true);
+ let width=r.at-l.at,height=b.at-t.at,ratio=width/height;
+ let edges=[l,r,t,b].map(x=>x.score).sort((a,b)=>a-b);
+ let aligned=edges[0]>.40&&edges[1]>.58&&edges[2]>.69&&ratio>.64&&ratio<.80&&
+  Math.abs(l.slope-r.slope)<.1&&Math.abs(t.slope-b.slope)<.1;
+ // Reject blank shapes and low-detail frames. Compare block averages for motion.
+ let sig=[],detail=0,sharp=0,brightness=0;
+ for(let y=24;y<216;y+=12)for(let x=30;x<150;x+=12){
+   let red=0,green=0,blue=0;
+   for(let dy=0;dy<12;dy+=2)for(let dx=0;dx<12;dx+=2){
+     const p=4*((y+dy)*w+x+dx);
+     red+=rgba[p];green+=rgba[p+1];blue+=rgba[p+2];
+     let v=Math.max(diff(p,p+4),diff(p,p+w*4));
+     if(v>18)detail++;
+     if(v>46)sharp++;
+   }
+   sig.push(red/36,green/36,blue/36);brightness+=(red+green+blue)/108;
+ }
+ const clear=detail>115&&sharp>38&&brightness/160>36&&brightness/160<245;
+ const padX=Math.ceil(Math.max(Math.abs(l.slope),Math.abs(r.slope))*height/2)+4;
+ const padY=Math.ceil(Math.max(Math.abs(t.slope),Math.abs(b.slope))*width/2)+4;
+ let x=Math.max(0,l.at-padX),y=Math.max(0,t.at-padY);
+ return {aligned,clear,sig,box:[x,y,Math.min(w,r.at+padX)-x,Math.min(h,b.at+padY)-y]};
+}
+function distance(a,b){
+ if(!a||!b)return Infinity;
+ let total=0;
+ for(let i=0;i<a.length;i++)total+=Math.abs(a[i]-b[i]);
+ return total/a.length;
+}
+class Shutter {
+ constructor(){this.last=null;this.reset()}
+ reset(){this.prev=null;this.since=null;this.absent=null}
+ lock(sig){this.last=sig;this.reset()}
+ sample(frame,now){
+   let {aligned,clear,sig}=frame;
+   const movement=distance(this.prev,sig);
+   this.prev=sig;
+   if(this.last){
+     if(!aligned&&distance(this.last,sig)>19){
+       this.absent??=now;
+       if(now-this.absent>=400)this.last=null;
+     }else this.absent=null;
+     if(this.last&&aligned&&clear&&distance(this.last,sig)>30)this.last=null;
+     if(this.last)return {text:'Karte wechseln oder kurz entfernen',progress:0};
+   }
+   if(!aligned||!clear||movement>6){
+     this.since=null;
+     return {text:!aligned?'Vier Kartenränder am Rahmen ausrichten':!clear?'Mehr Licht oder schärfer stellen':'Kurz ruhig halten',progress:0};
+   }
+   this.since??=now;
+   const progress=Math.min(1,(now-this.since)/550);
+   return {text:'Karte erkannt · ruhig halten',progress,shoot:progress===1};
+ }
+}
+
+</script>
+<script >
+
+'use strict';
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9♂♀]/g,''),ids=pokemonNames.map((_,i)=>i+1),nameOf=n=>pokemonNames[n-1],num=n=>'#'+String(n).padStart(4,'0'),pos=n=>'Seite '+Math.ceil(n/9)+' · Fach '+((n-1)%9+1),gi=n=>generations.findIndex(g=>n<=g[2])+1,percent=(a,b)=>(a*100/b).toLocaleString('de-DE',{maximumFractionDigits:1})+' %',key='pokedex.github.v1';
+let db={},limit=60,stream=null,files=[],token=0,worker,picked={},sessionCount=0,tab=0;
+const entry=n=>db[n]||{},cards=n=>entry(n).cards||[],count=n=>cards(n).reduce((a,c)=>a+c.qty,0),all=()=>ids.flatMap(n=>cards(n).map((c,i)=>({...c,n,i}))),identify=s=>ids.find(n=>Number(s.replace(/^#/,''))===n||[nameOf(n),english[n-1]].some(v=>norm(v)===norm(s))),url=c=>online&&/^https:\/\/assets\.tcgdex\.net\/[\w./-]+$/.test(c.image)?c.image+'/low.webp':'',art=c=>url(c)?'<img loading="lazy" src="'+url(c)+'" alt="'+esc(c.name)+'" onerror="this.replaceWith(document.createTextNode(\'Bild nicht verfügbar\'))">':'<span class="back" style="margin:auto">◇</span>';
+let online=false;
+function network(v){
+ online=v;
+ revision++;
+ $('online').checked=v;
+ $('status').textContent=v?'Katalog online':'Katalog aus';
+ $('lookup').textContent=v?'Kartenbilder suchen':'Bilder online suchen';
+ if(!v){$('hits').replaceChildren();$('picked').querySelector('img')?.remove()}
+ render()
+}
+function restoreDB(){
+ let saved=localStorage.getItem(key);
+ let value=JSON.parse(saved||'{}');
+ if(!value||typeof value!=='object'||Array.isArray(value))throw Error();
+ localStorage.setItem(key+'.test','1');localStorage.removeItem(key+'.test');
+ return value
+}
+let lastGood='{}',lastSaved='',blocked=false;
+function initStore(){
+ try{db=restoreDB();lastGood=JSON.stringify(db);lastSaved=localStorage.getItem(key+'.stamp')||''}
+ catch{blocked=true;$('warn').textContent='Kein lesbarer lokaler Speicher. Änderungen gelten nur bis zum Schließen. Bitte Backup sichern.'}
+ stamp()
+}
+function stamp(){
+ $('savedAt').textContent=blocked?'Nur in dieser Sitzung':lastSaved?'Lokal gespeichert am '+new Date(lastSaved).toLocaleString('de-DE'):'Deine Sammlung wird auf diesem Gerät gespeichert.'
+}
+function save(){
+ let json=JSON.stringify(db);
+ if(!blocked){
+  try{
+   if((localStorage.getItem(key)||'{}')!==lastGood){
+    db=JSON.parse(lastGood);render();alert('Der Stand hat sich in einem anderen Fenster geändert. Sichere offene Aufnahmen und öffne die App neu.');return false
+   }
+   localStorage.setItem(key,json);lastGood=json;
+   lastSaved=new Date().toISOString();
+   try{localStorage.setItem(key+'.stamp',lastSaved)}catch{}
+   $('warn').textContent='';
+  }catch{
+   db=JSON.parse(lastGood);
+   $('warn').textContent='Änderung nicht gespeichert. Bitte sichere die Sammlung und prüfe den Gerätespeicher.';
+   render();alert($('warn').textContent);return false
+  }
+ }
+ stamp();render();window.pokedexChanged?.();return true
+}
+function download(data,type,file){
+ const blob=new Blob([data],{type}),a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download=file;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+}
+function backupText(){
+ let owned={},meta={};
+ for(let n of ids)if(db[n]){if(count(n))owned[n]=true;meta[n]={count:count(n),lang:cards(n)[0]?.lang||'',note:entry(n).note||'',fav:!!entry(n).fav}}
+ return JSON.stringify({version:3,exported:new Date().toISOString(),owned,meta,collection:db})
+}
+async function backup(share=false){
+ let data=backupText(),file='Pokedex_'+new Date().toISOString().slice(0,19).replace(/:/g,'-')+'.json';
+ if(share){
+   try{
+    let f=new File([data],file,{type:'application/json'});
+    if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});return}
+   }catch(e){if(e.name==='AbortError')return}
+   $('backupCode').value=data;$('copyDialog').showModal();$('backupCode').select();return
+ }
+ download(data,'application/json',file)
+}
+function readBackup(text){
+ const raw=JSON.parse(text.replace(/^\uFEFF/,''));
+ const object=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
+ const validIndex=k=>/^[1-9]\d*$/.test(k)&&+k<=1025;
+ for(let obj of [raw.owned,raw.meta,...(raw.collection!==undefined?[raw.collection]:[])]){
+   if(!object(obj)||Object.keys(obj).some(k=>!validIndex(k)))throw Error();
+ }
+ const next={};
+ for(let n of ids){
+  const m=raw.meta[n]||{},x=raw.collection?.[n];
+  if(!object(m)||raw.owned[n]!=null&&typeof raw.owned[n]!=='boolean')throw Error();
+  if(raw.collection&&Object.hasOwn(raw.collection,n)){
+   if(!object(x)||!Array.isArray(x.cards)||x.cards.some(c=>!object(c)||!Number.isSafeInteger(c.qty)||c.qty<1||['name','lang','no','image','variant','rarity','set','id'].some(k=>c[k]!=null&&typeof c[k]!=='string')))throw Error();
+   next[n]={cards:x.cards.map(c=>Object.fromEntries(Object.entries(c).filter(([k])=>["name","lang","no","image","variant","rarity","set","id","qty","quick"].includes(k)))),fav:!!x.fav,note:String(x.note||'')}
+  }else if(raw.owned[n]||raw.meta[n]){
+   next[n]={fav:!!m.fav,note:String(m.note||''),cards:raw.owned[n]?[{quick:true,name:nameOf(n),qty:Math.max(1,parseInt(m.count)||1),lang:String(m.lang||'')}]:[]}
+  }
+ }
+ return next
+}
+function importText(text){
+ try{
+   let next=readBackup(text),size=Object.values(next).reduce((a,d)=>a+d.cards.reduce((s,c)=>s+c.qty,0),0);
+   if(!size&&ids.some(count))return alert('Diese Sicherung enthält keine Karten. Die Sammlung bleibt erhalten.');
+   if(!confirm(size+' Karten laden und den aktuellen Stand ersetzen? Beim nächsten Abgleich gilt das auch für andere Geräte. Sichere deinen Stand vorher.'))return;
+   db=next;if(save())alert(size+' Karten übernommen. '+(blocked?'Speicherung nur in dieser Sitzung.':''))
+ }catch{alert('Kein gültiges Pokédex-Backup. Die Sammlung bleibt unverändert.')}
+}
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;e.target.value='';try{importText(await f.text())}catch{alert('Datei ist nicht lesbar.')}};
+$('online').onchange=e=>network(e.target.checked);
+$('loadCode').onclick=()=>importText($('pasteCode').value);
+$('share').onclick=()=>backup(true);
+$('copyCode').onclick=async()=>{try{await navigator.clipboard.writeText($('backupCode').value);$('copyCode').textContent='Kopiert'}catch{$('backupCode').select()}};
+function chooseNetwork(){
+ if(!online){
+  if(!confirm('Online-Katalog für diese Sitzung aktivieren? Kartendaten und Bilder werden von TCGdex abgerufen. An TCGdex gehen Suchbegriffe und Bildanfragen. Deine Fotos bleiben auf dem Gerät.'))return;
+  network(true)
+ }
+ lookup()
+}
+// In-progress scans are separate from the portable collection backup.
+let pendingStore=null,loadingShots=true,storing=0,volatileShots=false;
+function notice(){
+ let s=volatileShots?'Offene Fotos eventuell nur in diesem Tab. Vor dem Schließen prüfen.':loadingShots?'Prüfe lokale Fotos …':storing?'Fotos werden gespeichert …':files.length?files.length+' offene Fotos lokal vorgemerkt.':'';
+ $('queueState').textContent=s;
+ $('scanState').textContent=s;
+ $('scanState').hidden=!s;
+ $('scanState').classList.toggle('danger',volatileShots);
+ $('trayState').textContent=s;
+ $('pendingCount').textContent=files.length+' / '+cap+' Fotos'+(volatileShots?' · nur Tab':storing?' · …':'');
+}
+function record(f,blob){
+ if(!pendingStore){volatileShots=true;notice();return}
+ try{
+   let t=pendingStore.transaction('pending','readwrite'),s=t.objectStore('pending');
+   if(blob)s.put({key:f.key,blob,thumb:f.thumb});else s.delete(f.key);
+   storing++;notice();
+   t.oncomplete=()=>{storing--;notice()};
+   t.onabort=()=>{volatileShots=true;storing--;notice()}
+ }catch{volatileShots=true;notice()}
+}
+function resumeShots(){
+ let finished=false;
+ const finish=bad=>{
+   if(finished)return;
+   finished=true;loadingShots=false;volatileShots=bad;
+   $('openCam').disabled=files.length>=cap;
+   $('photo').disabled=$('batch').disabled=false;
+   tray();notice()
+ };
+ $('openCam').disabled=$('photo').disabled=$('batch').disabled=true;notice();
+ try{
+   const r=indexedDB.open('pokedex-github-shots-v1',1);
+   r.onupgradeneeded=()=>r.result.createObjectStore('pending',{keyPath:'key'});
+   r.onerror=r.onblocked=()=>finish(true);
+   r.onsuccess=()=>{
+    if(finished){r.result.close();return}
+    pendingStore=r.result;
+    let read=pendingStore.transaction('pending').objectStore('pending').getAll(undefined,cap);
+    read.onsuccess=()=>{if(finished)return;for(let item of read.result)files.push({url:URL.createObjectURL(item.blob),thumb:item.thumb,key:item.key,id:++sequence});finish(false)};
+    read.onerror=()=>finish(true)
+   };
+   setTimeout(()=>finish(true),5000)
+ }catch{finish(true)}
+}
+
+initStore();
+function go(t){if(tab===1&&t!==1)leaveScan();tab=t;['dex','scan','album','data'].forEach((v,i)=>{$(v).hidden=t!==i;$('nav').children[i].classList.toggle('active',i===t)});render();scrollTo(0,0)}
+$('nav').innerHTML=['Pokédex','Scannen','Karten','Übersicht'].map((s,i)=>'<button onclick="go('+i+')"><svg viewBox="0 0 24 24"><path d="'+['M3 4H10L12 6L14 4H21V20H14L12 22L10 20H3ZM12 6V21','M3 9V4H8M16 4H21V9M3 15V20H8M16 20H21V15M2 12H22','M8 3H20V19H8ZM4 6V22H16M11 7H17V13H11Z','M4 20V12M12 20V4M20 20V8'][i]+'"/></svg>'+s+'</button>').join('');
+$('gen').innerHTML+=generations.map((g,i)=>'<option value="'+(i+1)+'">'+g[0]+'</option>').join('');
+$('suggest').innerHTML=ids.map(n=>'<option value="'+nameOf(n)+'">'+num(n)+'</option>').join('');
+function spot(n){return '<div class="spot between"><div>'+nameOf(n)+' · '+num(n)+'<br><b>'+pos(n)+'</b><br><small>Reihe '+(Math.floor((n-1)%9/3)+1)+', Spalte '+((n-1)%3+1)+'</small></div><div class="matrix">'+ids.slice(0,9).map(i=>'<i class="'+(i===(n-1)%9+1?'on':'')+'"></i>').join('')+'</div></div>'}
+function render(){
+let have=ids.filter(count).length;
+$('hero').hidden=tab===1;
+$('hero').innerHTML='<div class="between"><div><b>'+have+'</b> / 1.025 Pokémon</div><span>'+percent(have,1025)+'</span></div><progress max="1025" value="'+have+'"></progress>'+ids.reduce((a,n)=>a+count(n),0)+(ids.reduce((a,n)=>a+count(n),0)===1?' Karte · ':' Karten · ')+(1025-have)+' fehlen';
+if(tab===1)return;
+if(tab===3){$('stats').innerHTML='<h3>Generationen</h3>'+generations.map(([title,a,b])=>{let k=ids.slice(a-1,b).filter(count).length,t=b-a+1;return '<p class="sub">'+title+'<br><b>'+k+' / '+t+' · '+percent(k,t)+' · '+(t-k)+' fehlen</b><progress max="'+t+'" value="'+k+'"></progress></p>'}).join('');return}
+if(tab===2){$('gallery').innerHTML=all().filter(c=>[c.name,c.set,c.lang,c.no,nameOf(c.n)].join(' ').toLowerCase().includes($('aq').value.trim().toLowerCase())).map(c=>'<button onclick="detail('+c.n+','+c.i+')">'+art(c)+esc(c.name)+' ×'+c.qty+'<br>'+esc(c.set)+' '+esc(c.no)+'<br>'+esc(c.lang)+'</button>').join('')||'<p style="grid-column:1/-1">Keine passenden Karten. Über „Scannen“ kannst du Karten hinzufügen.</p>';return}
+let q=$('q').value.trim(),g=+$('gen').value,f=$('filter').selectedIndex;
+let rows=ids.filter(n=>(!g||gi(n)===g)&&(!q||(/^#?\d+$/.test(q)?n===Number(q.replace('#','')):[nameOf(n),english[n-1]].some(x=>norm(x).includes(norm(q)))))&&[true,count(n),!count(n),entry(n).fav][f]);
+let hit=identify(q)||(rows.length===1&&rows[0]);$('loc').innerHTML=q&&rows.includes(hit)?spot(hit):'';
+$('total').textContent=rows.length+' Treffer';$('more').hidden=limit>=rows.length;
+$('list').innerHTML=rows.slice(0,limit).map(n=>'<article class="'+(count(n)?'have':'')+'"><button class="flat" aria-label="Details" onclick="detail('+n+')"><div class="thumb">'+art(cards(n).find(c=>url(c))||{})+'</div></button><button class="flat info" onclick="detail('+n+')"><small>'+num(n)+' · Gen. '+gi(n)+'</small>'+nameOf(n)+'<small>'+pos(n)+(count(n)?' · '+count(n)+'×':'')+'</small></button><button aria-label="Favorit" class="flat star" onclick="fav('+n+')">'+(entry(n).fav?'★':'☆')+'</button><button class="check '+(count(n)?'primary':'')+'" aria-label="Bestand" onclick="toggle('+n+')">'+(count(n)?'✓':'+')+'</button></article>').join('')||'Keine Treffer. Prüfe Generation und Filter.'}
+for(let id of ['gen','q','filter','aq'])$(id).oninput=()=>{limit=60;render()};
+function random(){let pool=ids.filter(n=>!count(n)&&(!+$('gen').value||gi(n)===+$('gen').value));if(pool.length)detail(pool[Math.floor(Math.random()*pool.length)]);else alert('Vollständig!')}
+function fav(n){(db[n]??={cards:[]}).fav=!entry(n).fav;save()}
+function toggle(n){if(count(n)){detail(n);return}(db[n]??={cards:[]}).cards.push({name:nameOf(n),qty:1,lang:'',quick:true});save()}
+function detail(n,i=0){
+let c=cards(n)[i]||{};
+$('details').innerHTML=spot(n)+(cards(n).length>1?'<select class="wide" onchange="detail('+n+',+this.value)">'+cards(n).map((x,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+esc([x.name,x.set,x.no,x.lang,x.variant].join(' '))+'</option>').join('')+'</select>':'')+(url(c)?'<div class="art">'+art(c)+'</div>':'')+'<p>'+esc([c.name,c.set,c.no,c.variant,c.rarity].filter(Boolean).join(' · '))+'</p><div class="row"><label>Anzahl<input type="number" id="qty" value="'+(c.qty||0)+'" min="0"></label><label>Sprache<select id="dl"><option value="">Offen</option>'+$('lang').innerHTML+'</select></label></div><label>Notizen zum Pokémon<textarea id="note">'+esc(entry(n).note)+'</textarea></label><button class="wide primary" id="commit">Speichern</button><button class="wide" id="extra">Karte mit Set erfassen</button>'+(c.qty?'<button class="wide danger" id="remove">Diese Ausgabe entfernen</button>':'');
+$('dl').value=Array.from($('dl').options).find(o=>o.text===c.lang)?.value||'';
+$('commit').onclick=()=>{let qty=Number($('qty').value);if(!Number.isSafeInteger(qty)||qty<0||!$('qty').value)return alert('Bitte Anzahl prüfen.');if(!qty&&c.qty&&!confirm('Diese Ausgabe entfernen?'))return;let d=db[n]??={cards:[]};d.note=$('note').value;if(qty)d.cards[i]={name:nameOf(n),quick:true,...c,qty,lang:$('dl').value?$('dl').selectedOptions[0].text:''};else d.cards.splice(i,1);$('dialog').close();save()};
+if(c.qty)$('remove').onclick=()=>{$('qty').value=0;$('commit').click()};
+$('extra').onclick=()=>{$('dialog').close();go(1);$('species').value=nameOf(n);$('card').value=$('lang').value==='en'?english[n-1]:nameOf(n)};
+if(!$('dialog').open)$('dialog').showModal()}
+function csv(){let rows=[['Nummer','Pokémon','Generation','Seite','Fach','Anzahl','Kartenname','Sprache','Set','Karten-Nr.','Variante','Seltenheit','Favorit','Notiz','Bild']];for(let n of ids)for(let c of count(n)?cards(n):[{}])rows.push([num(n),nameOf(n),gi(n),Math.ceil(n/9),(n-1)%9+1,c.qty||0,c.name,c.lang,c.set,c.no,c.variant,c.rarity,entry(n).fav?'Ja':'Nein',entry(n).note,url(c)]);download('\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/^[=+@\-\t\r]/,"'$&").replaceAll('"','""')+'"').join(';')).join('\r\n'),'text/csv;charset=utf-8','Pokédex.csv')}
+go(0);
+
+
+let sets={};let revision=0,recognizer,cache={},busy=false;
+const msg=s=>$('msg').textContent=s;
+function clearPick(){revision++;picked={};$('picked').innerHTML=$('hits').innerHTML='';$('set').value=$('rarity').value=''}
+function clearFields(){clearPick();for(let x of ['card','num','species'])$(x).value='';$('amount').value=1;$('variant').selectedIndex=0;msg('')}
+
+async function loadOCR(){
+ if(typeof embeddedWorker==='undefined' && document.readyState!=='complete')await new Promise(resolve=>window.addEventListener('load',resolve,{once:true}));
+ if(!recognizer){
+  const u=URL.createObjectURL(new Blob([embeddedWorker],{type:'text/javascript'}));
+  recognizer=Tesseract.createWorker(['deu','eng'],1,{workerPath:u,workerBlobURL:false,cacheMethod:'none',errorHandler:e=>console.warn('OCR',e)}).catch(e=>{recognizer=null;throw e}).finally(()=>URL.revokeObjectURL(u))
+ }
+ return recognizer
+}
+function parseText(txt){
+let parts=txt.split('\n'),top=parts.slice(0,4).join(' '),bottom=parts.slice(-6).join(' '),lang=/\b(DE|EN|FR|IT|ES|PT)\b/i.exec(bottom)?.[1]?.toLowerCase()||(/\b(KP|Basis|Schwäche|Rückzug|Resistenz|deines|deinem)\b/i.test(txt)?'de':/\b(HP|Basic|Weakness|Retreat|Resistance|your)\b/i.test(txt)?'en':'');
+let nr=bottom.match(/\b([A-Z]{0,3}\d{1,4})\s*[\/／]\s*([A-Z]{0,3}\d{1,4})\b/i);
+let values=top.split(/\s+/).map(norm),found=[];
+for(let n of ids)for(let [l,v] of [['de',nameOf(n)],['en',english[n-1]]]){
+let s=norm(v);if(values.includes(s)||(s.length>=5&&norm(top).includes(s)))found.push({n,l,s})}
+found.sort((a,b)=>b.s.length-a.s.length);let best=found[0];
+if(!lang&&best&&nameOf(best.n)!==english[best.n-1])lang=best.l;
+const code=bottom.match(/\b([A-Z0-9]{2,5})\s+(DE|EN|FR|IT|ES|PT)\s+(?=[A-Z0-9]{1,6}\s*\/)/i)?.[1]?.toUpperCase();
+return {code,n:best?.n,lang,no:nr?nr[1]+'/'+nr[2]:''}}
+async function processImage(image,w,h){
+const t=token,canvas=$('canvas'),width=w,height=h;
+let scale=Math.min(1750/height,1400/width,2);canvas.width=width*scale;canvas.height=height*scale;
+canvas.getContext('2d').drawImage(image,(w-width)/2,(h-height)/2,width,height,0,0,canvas.width,canvas.height);
+$('add').disabled=true;msg('Lese die Karte … Die Erkennung läuft lokal.');
+let rev=revision;
+try{
+let ocr=await Promise.race([loadOCR(),new Promise((_,fail)=>setTimeout(fail,40000))]);if(t!==token||rev!==revision)return;
+let strip=document.createElement('canvas'),H=canvas.height,W=canvas.width;strip.width=W;strip.height=Math.ceil(H*.48);let ctx=strip.getContext('2d');ctx.filter='grayscale(100%) contrast(145%)';ctx.drawImage(canvas,0,0,W,H*.24,0,0,W,H*.24);ctx.drawImage(canvas,0,H*.76,W,H*.24,0,H*.24,W,H*.24);
+await ocr.setParameters({tessedit_pageseg_mode:'11'});
+let res=await Promise.race([ocr.recognize(strip),new Promise((_,fail)=>setTimeout(fail,25000))]);if(t!==token||rev!==revision)return;
+let a=parseText(res.data.text);
+if(a.lang)$('lang').value=a.lang;
+$('num').value=a.no;if(a.n){$('species').value=nameOf(a.n);$('card').value=$('lang').value==='en'?english[a.n-1]:nameOf(a.n)}
+if(a.code)$('set').value=a.code;
+if(!online)msg(a.n||a.no?'Offline gelesen. Bitte Sprache, Nummer und Set prüfen.':'Bitte Name und Nummer selbst ergänzen.');
+else if(!a.n&&!a.no)msg('Keine sichere Erkennung. Bitte Name und Nummer ergänzen.');
+else await lookup(a.lang?'Sprache vorgeschlagen. ':'Sprache übernommen, bitte prüfen. ')
+}catch{if(t===token&&rev===revision)msg('Texterkennung nicht verfügbar. Name und Nummer eingeben oder Aufnahme überspringen.')}
+finally{if(t===token)$('add').disabled=false}}
+async function api(l,path){if(!online)throw Error();let abort=new AbortController(),timer=setTimeout(()=>abort.abort(),18000);try{let res=await fetch('https://api.tcgdex.net/v2/'+l+'/'+path,{signal:abort.signal});if(!res.ok)throw Error();return await res.json()}finally{clearTimeout(timer)}}
+const cleanNo=s=>String(s).toUpperCase().replace(/^([A-Z]*)0+(?=\d)/,'$1');
+async function lookup(prefix=''){
+clearPick();let r=revision,l=$('lang').value,n=identify($('species').value.trim()),s=norm($('card').value.trim()||(n?(l==='en'?english[n-1]:nameOf(n)):'')),[no,max]=$('num').value.replace(/\s/g,'').split('/');
+if(!s&&!no)return msg('Bitte Kartenname oder Nummer eintragen.');
+if(l==='other')return msg('Bitte Set von Hand eintragen.');
+msg('Suche passende Ausgaben …');
+try{
+if(max&&!sets[l])sets[l]=api(l,'sets').then(x=>Object.fromEntries(x.map(v=>[v.id,v.cardCount?.official]))).catch(()=>({}));
+if(!cache[l])cache[l]=(await api(l,'cards')).filter(c=>!/^A\d|^B\d|^P-A/.test(c.id));
+if(r!==revision)return;
+let matches=cache[l].filter(c=>(!s||norm(c.name).includes(s))&&(!no||cleanNo(c.localId)===cleanNo(no)));
+if(!matches.length)return msg('Kein Treffer. Sprache und Nummer prüfen oder nur den Namen suchen.');
+matches.sort((a,b)=>Number(norm(b.name)===s)-Number(norm(a.name)===s));
+if(max&&matches.length>1){
+let sizes=await Promise.race([sets[l],new Promise(ok=>setTimeout(()=>ok({}),1500))]);if(r!==revision)return;
+let weight=c=>Number(sizes[c.id.slice(0,c.id.lastIndexOf('-'))])===Number(max)?1:0;
+matches.sort((a,b)=>weight(b)-weight(a));
+if(weight(matches[0]))prefix+='Passende Setgröße zuerst. ';
+}
+let drawn=0;
+function draw(){let next=matches.slice(drawn,drawn+18);drawn+=next.length;
+for(let c of next){let b=document.createElement('button');b.innerHTML=art(c)+esc(c.name)+'<br>'+esc(c.id);b.onclick=()=>choose(c);$('hits').append(b)}
+if(drawn<matches.length){let b=document.createElement('button');b.textContent='Mehr Bilder';b.onclick=()=>{b.remove();draw()};$('hits').append(b)}}
+draw();msg(prefix+matches.length+' Treffer. Bitte Bild auswählen.');
+async function choose(c){let ticket=++revision;msg('Lade Set und Details …');
+try{let d=await api(l,'cards/'+encodeURIComponent(c.id));if(ticket!==revision)return;
+let dn=d.dexId?.[0]||identify(d.name)||n;
+if(dn&&ids.includes(+dn))$('species').value=nameOf(+dn);
+$('card').value=d.name;$('set').value=d.set.name;$('rarity').value=d.rarity||'';
+let official=d.set.cardCount?.official;
+$('num').value=d.localId+(official?'/'+official:'');picked={image:d.image||c.image||'',id:d.id};
+$('picked').innerHTML=(url(picked)?'<img class="art" src="'+url(picked).replace('/low.','/high.')+'" alt="Kartenbild" onerror="this.hidden=true">':'')+'<p class="spot">'+esc(d.name)+' · '+esc(d.set.name)+' · '+esc($('num').value)+'</p>';
+msg((max&&official&&+max!==+official?'Achtung, Setgröße weicht ab! ':'')+prefix+'Bitte Bild, Sprache und Variante prüfen.')}
+catch{if(ticket===revision)msg('Details nicht verfügbar. Set bitte selbst eintragen.')}} 
+if(matches.length===1)await choose(matches[0])
+}catch{if(r===revision)msg('Katalog nicht erreichbar. Du kannst alle Felder selbst ausfüllen.')}}
+$('lookup').onclick=chooseNetwork;
+for(let id of ['lang','species','card','num'])$(id).oninput=()=>{if(picked.id||online)clearPick();else revision++;if(id==='species'||id==='lang'){let n=identify($('species').value.trim());$('card').value=n?($('lang').value==='en'?english[n-1]:nameOf(n)):''}msg('Angaben geändert. Bilder bei Bedarf erneut suchen.')};
+$('add').onclick=()=>{let n=identify($('species').value.trim()),qty=+$('amount').value;
+if(!n)return alert('Bitte ein Pokémon im Nationaldex auswählen.');
+if(!Number.isSafeInteger(qty)||qty<1)return alert('Anzahl prüfen.');
+let c={...picked,name:$('card').value.trim()||nameOf(n),set:$('set').value.trim(),no:$('num').value.trim(),rarity:$('rarity').value,variant:$('variant').value,lang:$('lang').selectedOptions[0].text,qty};
+if((!c.set||!c.no)&&!confirm('Set oder Nummer fehlt. Trotzdem speichern?'))return;
+let arr=(db[n]??={cards:[]}).cards,same=arr.find(x=>['id','name','lang','no','set','variant'].every(k=>x[k]===c[k]));
+if(same && !Number.isSafeInteger(same.qty+qty))return alert('Anzahl zu groß.');if(same)same.qty+=qty;else if(arr.length===1&&arr[0].quick&&arr[0].qty===1&&confirm('Den vorhandenen Platzhalter durch diese Karte ersetzen?'))arr[0]=c;else arr.push(c);
+if(!save())return;sessionCount+=qty;$('series').textContent=sessionCount+' gespeichert';advance();if($('preview').hidden)msg('✓ '+nameOf(n)+' · '+pos(n))};
+
+
+</script>
+<script >
+'use strict';
+const shutter=new Shutter(),probe=document.createElement('canvas'),cap=30;
+probe.width=180;probe.height=240;
+const probeCtx=probe.getContext('2d',{willReadFrequently:true});
+let auto=true,serial=true,active=null,continuous=false,loop=0,request=0,encoding=false,sequence=0,reviewed=0;
+function mode(batch){
+ serial=batch;
+ $('single').setAttribute('aria-pressed',String(!serial));
+ $('multiple').setAttribute('aria-pressed',String(serial));
+ $('instructions').textContent=serial?'Bis zu 30 Karten aufnehmen. Tippe jederzeit auf „Jetzt prüfen“ oder wähle ein einzelnes Foto aus.':'Nach jeder Aufnahme kannst du die Karte direkt prüfen und speichern.';
+ shutter.reset();
+}
+function tray(){
+ $('tray').hidden=!files.length;
+ $('pendingCount').textContent=files.length+' / '+cap+' Fotos';
+ $('strip').replaceChildren();
+ files.forEach((f,i)=>{
+   let b=document.createElement('button'),img=new Image(),badge=document.createElement('span');
+   img.loading='lazy';img.src=f.thumb||f.url;img.alt='Foto '+(i+1)+' einzeln prüfen';badge.textContent=i+1;
+   b.append(img,badge);b.onclick=()=>review(f,false);$('strip').append(b);
+ });
+ $('strip').scrollLeft=$('strip').scrollWidth;
+ $('reviewAll').textContent=files.length>1?'Jetzt prüfen ('+files.length+')':'Jetzt prüfen';
+ $('openCam').disabled=files.length>=cap;
+ $('snap').disabled=encoding||files.length>=cap;
+ $('reviewAll').disabled=$('undo').disabled=encoding;
+ $('form').hidden=!!stream&&!active;
+ $('camera').hidden=!!active;
+ $('reviewCam').hidden=!active||!stream;
+ $('preview').hidden=!active;
+ document.body.classList.toggle('capturing',!!stream&&!active);notice();
+}
+function removeShot(f){
+ let i=files.indexOf(f);
+ if(i>=0){record(f,null);files.splice(i,1);URL.revokeObjectURL(f.url)}
+}
+function appendShot(blob,thumb){
+ let f={thumb,url:URL.createObjectURL(blob),id:++sequence};
+ f.key=Date.now()+'-'+String(sequence).padStart(6,'0')+'-'+Math.random().toString(36).slice(2);files.push(f);record(f,blob);return f;
+}
+function stop(){
+ request++;clearTimeout(loop);shutter.reset();
+ stream?.getTracks().forEach(t=>t.stop());stream=null;
+ $('vid').srcObject=null;$('live').hidden=true;$('start').hidden=false;
+ $('openCam').disabled=false;
+ tray();
+}
+function leaveScan(){
+ token++;active=null;clearFields();stop();
+ $('add').disabled=false;
+}
+function hint(text,progress=0){
+ if($('hint').textContent!==text)$('hint').textContent=text;
+ $('meter').value=progress;$('frame').classList.toggle('steady',progress>0);
+}
+function crop(){
+ const v=$('vid'),w=v.videoWidth,h=v.videoHeight;
+ const width=Math.min(w,h*.75),height=width/.75;
+ return [(w-width)/2,(h-height)/2,width,height];
+}
+function inspect(){
+ probeCtx.drawImage($('vid'),...crop(),0,0,180,240);
+ return inspectCard(probeCtx.getImageData(0,0,180,240).data);
+}
+function schedule(){
+ clearTimeout(loop);
+ if(!stream||active||document.hidden||encoding||!auto)return;
+ loop=setTimeout(()=>{
+   if(!stream||active||encoding||!auto)return;
+   let v=$('vid');
+   if(v.readyState>=2&&v.videoWidth&&v.videoHeight&&!v.paused){
+     try{
+       const frame=inspect(),state=shutter.sample(frame,performance.now());
+       hint(state.text,state.progress);
+       if(state.shoot){take(frame);return}
+     }catch{hint('Bitte manuell aufnehmen')}
+   }
+   schedule();
+ },130);
+}
+$('openCam').onclick=async()=>{
+ const ticket=++request;
+ $('openCam').disabled=true;msg('');
+ try{
+   let s=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1920}},audio:false});
+   if(ticket!==request||tab!==1||active||files.length>=cap){s.getTracks().forEach(t=>t.stop());return}
+   stream=s;$('vid').srcObject=s;$('live').hidden=false;$('start').hidden=true;
+   s.getVideoTracks()[0].onended=()=>{if(stream===s)stop()};
+   tray();scrollTo(0,0);await $('vid').play();
+   if(ticket!==request)return;
+   hint(auto?'Karte im Rahmen ausrichten':'Manuell aufnehmen');schedule();
+ }catch{if(ticket===request){stop();msg('Kein Kamerazugriff. Wähle Einzelfoto oder Mehrere Fotos.')}} 
+};
+$('reviewCam').onclick=()=>stop();
+$('pause').onclick=()=>{stop();scrollTo(0,0)};
+$('auto').onclick=()=>{
+ auto=!auto;$('auto').setAttribute('aria-pressed',String(auto));
+ $('auto').textContent=auto?'Automatik an':'Automatik aus';
+ shutter.reset();hint(auto?'Karte ausrichten':'Manuell aufnehmen');schedule()
+};
+$('snap').onclick=()=>{
+ if(!stream||$('vid').readyState<2)return hint('Warte auf Kamerabild …');
+ let f;try{f=inspect()}catch{f={sig:null}}
+ take(f,true);
+};
+async function take(frame,manual=false){
+ if(!stream||active||encoding||files.length>=cap)return;
+ const ticket=request,immediate=!serial;
+ encoding=true;clearTimeout(loop);$('snap').disabled=true;$('reviewAll').disabled=$('undo').disabled=true;
+ let buffer=document.createElement('canvas');
+ try{
+   const [x,y,w,h]=crop(),[left,top,bw,bh]=manual?[0,0,180,240]:frame.box;
+   const width=w*bw/180,height=h*bh/240,scale=Math.min(1,1800/height);
+   buffer.width=Math.round(width*scale);buffer.height=Math.round(height*scale);
+   buffer.getContext('2d').drawImage($('vid'),x+left*w/180,y+top*h/240,width,height,0,0,buffer.width,buffer.height);
+   $('frame').classList.add('flash');setTimeout(()=>$('frame').classList.remove('flash'),140);
+   hint('Aufnahme …');
+   const blob=await new Promise(ok=>buffer.toBlob(ok,'image/jpeg',.93));
+   if(!blob)throw Error();
+   shutter.lock(frame.sig);
+   // Small thumbnails keep the contact strip independent of full-resolution decodes.
+   const tiny=document.createElement('canvas');
+   tiny.width=96;tiny.height=134;
+   tiny.getContext('2d').drawImage(buffer,0,0,tiny.width,tiny.height);
+   const shot=appendShot(blob,tiny.toDataURL('image/jpeg',.76));
+   tiny.width=tiny.height=1;
+   hint('✓ Aufgenommen · nächste Karte');
+   if(ticket===request&&tab===1){
+     if(files.length===cap){stop();review(files[0],true)}
+     else if(immediate)review(shot,false);
+   }
+ }catch{shutter.reset();hint('Aufnahme fehlgeschlagen. Noch einmal versuchen.')}
+ finally{buffer.width=buffer.height=1;encoding=false;tray();schedule()}
+}
+function review(f,all){
+ if(!f||!files.includes(f))return;
+ clearTimeout(loop);if(all&&stream)stop();
+ if(stream)$('vid').pause();
+ continuous=all;if(all)reviewed=0;
+ openShot(f);
+}
+function openShot(f){
+ active=f;clearFields();const t=++token;
+ $('canvas').classList.remove('large');$('canvas').width=1;$('canvas').height=1;
+ $('add').disabled=true;
+ $('queue').textContent=continuous?'Foto '+(reviewed+1)+' von '+(reviewed+files.length):'Einzelprüfung · Foto '+(files.indexOf(f)+1);
+ $('add').textContent=continuous&&files.length>1?'Speichern & weiter':'Karte speichern';
+ $('later').textContent=continuous&&files.length>1?'Hinten anstellen':'Später prüfen';
+ tray();scrollTo(0,0);msg('Lade Foto …');
+ const img=new Image();
+ img.onload=()=>{if(t===token)processImage(img,img.naturalWidth,img.naturalHeight)};
+ img.onerror=()=>{if(t===token){$('add').disabled=false;msg('Foto unlesbar. Manuell erfassen oder verwerfen.')}};
+ img.src=f.url;
+}
+function returnToCamera(){
+ token++;active=null;continuous=false;clearFields();$('add').disabled=false;
+ $('add').textContent='Speichern & weiter';tray();scrollTo(0,0);
+ if(stream){
+   const current=stream;
+   shutter.reset();hint('Karte wechseln oder kurz entfernen');
+   $('vid').play().then(schedule).catch(()=>{if(stream===current)stop()})
+ }
+}
+function advance(){
+ if(active){removeShot(active);reviewed++}
+ if(continuous&&files.length)openShot(files[0]);
+ else returnToCamera();
+}
+$('later').onclick=()=>{
+ if(continuous&&files.length>1){files.push(files.shift());openShot(files[0])}
+ else returnToCamera()
+};
+$('backToTray').onclick=returnToCamera;
+$('discard').onclick=()=>{if(confirm('Nur dieses Foto verwerfen?'))advance()};
+$('undo').onclick=()=>{if(files.length&&confirm('Letztes Foto verwerfen?')){removeShot(files.at(-1));shutter.lock(null);tray();schedule()}};
+$('reviewAll').onclick=()=>review(files[0],true);
+$('canvas').onclick=()=>$('canvas').classList.toggle('large');
+$('single').onclick=()=>mode(false);$('multiple').onclick=()=>mode(true);
+for(let id of ['photo','batch'])$(id).onchange=e=>{
+ const input=Array.from(e.target.files);e.target.value='';
+ if(!input.length||encoding||active)return;
+ if(input.length+files.length>cap)return alert('Noch '+(cap-files.length)+' freie Plätze. Bitte weniger Fotos wählen oder zuerst prüfen.');
+ let added=input.map(f=>appendShot(f));tray();
+ if(id==='photo'&&!serial)review(added[0],false);
+ else if(files.length===cap||id==='batch')review(files[0],true);
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&stream)stop()});
+window.addEventListener('pagehide',stop);
+window.addEventListener('beforeunload',e=>{if(files.length){e.preventDefault();e.returnValue=''}});
+mode(true);tray();resumeShots();$('boot').remove();
+
+</script>
+<script src="config.js"></script><script src="sync.js"></script></body></html>
